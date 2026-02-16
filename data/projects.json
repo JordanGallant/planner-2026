@@ -1,0 +1,843 @@
+[
+  {
+    "id": "rv2wfu",
+    "title": "PC/Server/Hackintosh",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A versatile multi-purpose PC/server capable of running multiple operating systems including Windows, Linux, and macOS (Hackintosh). The system is designed for flexible computing needs, supporting tasks from general productivity to light gaming and server applications.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "hackintosh",
+      "custom-pc",
+      "multi-os",
+      "home-server",
+      "gaming"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 730,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:41:48.205Z"
+  },
+  {
+    "id": "76yxeh",
+    "title": "Pen Plotter",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A DIY computer-controlled pen plotter designed for creating generative art and precise drawing projects. The machine uses stepper motors and a servo mechanism to control pen movement and lifting across a drawing surface. It features an aluminum extrusion frame for stability and precision, allowing for complex geometric and algorithmic art generation.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "cnc",
+      "arduino",
+      "generative-art",
+      "maker-project",
+      "robotics"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 150,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:42:03.124Z"
+  },
+  {
+    "id": "x7db01",
+    "title": "EEG/EMG/ECG",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A custom PCB for multi-channel brain-computer interface and biometric sensing, compatible with Open BCI protocols. The device will enable precise neural signal acquisition through EEG, EMG, and ECG measurement techniques. It aims to provide researchers and developers with a flexible, open-source hardware platform for advanced physiological monitoring.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "neurotechnology",
+      "biomedical",
+      "open-hardware",
+      "signal-processing",
+      "medical-electronics"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": null,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:42:16.436Z"
+  },
+  {
+    "id": "dbmp02",
+    "title": "Pwnagotchi",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "Pwnagotchi is an AI-powered WiFi reconnaissance device built on a Raspberry Pi Zero W platform. The device uses machine learning algorithms to passively collect and analyze WiFi network data, presenting insights on an e-ink display and enabling advanced network security assessment and auditing capabilities.",
+    "thumbnailUrl": null,
+    "category": "security",
+    "tags": [
+      "raspberry-pi",
+      "cybersecurity",
+      "ai",
+      "wireless",
+      "network-hacking",
+      "iot"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 76,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:42:28.816Z"
+  },
+  {
+    "id": "p0j6c9",
+    "title": "Roomba Hack",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "This project aims to develop a custom PCB and firmware modification for a Roomba robot vacuum to enable advanced autonomous navigation and enhanced sensor capabilities beyond stock functionality. By creating a specialized hardware interface, the modified Roomba will support custom routing, additional environmental sensing, and programmable behaviors.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "robotics",
+      "embedded-systems",
+      "iot",
+      "hardware-hacking",
+      "pcb-design"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 115,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:42:40.954Z"
+  },
+  {
+    "id": "tetluv",
+    "title": "Wireless Camera",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A wireless camera system using an ESP32-CAM module for remote visual monitoring and streaming. The device will capture high-resolution images and video, transmit data over WiFi, and operate independently using battery power. It is designed for applications like home security, wildlife observation, or remote surveillance.",
+    "thumbnailUrl": null,
+    "category": "security",
+    "tags": [
+      "iot",
+      "esp32",
+      "wireless",
+      "camera",
+      "embedded-systems"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 44.25,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:42:53.428Z"
+  },
+  {
+    "id": "a1tcro",
+    "title": "FPV Drone",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "An immersive first-person view (FPV) drone for aerial photography, racing, and exploration. This custom-built drone will provide real-time video transmission to FPV goggles, allowing the pilot to experience flight from the drone's perspective with high maneuverability and responsiveness.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "drone",
+      "robotics",
+      "fpv",
+      "rc-electronics",
+      "aerial-photography"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 645,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:43:06.852Z"
+  },
+  {
+    "id": "ckqvfc",
+    "title": "Cassette Bender",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "Cassette Bender is a hardware audio modification project that explores creative circuit bending techniques using a standard cassette tape mechanism. The device will introduce unconventional audio manipulation and lo-fi sound effects by electronically interrupting and modifying tape playback signals. The goal is to create an experimental audio tool for musicians and sound artists interested in unique, glitchy audio transformations.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "circuit-bending",
+      "audio-hardware",
+      "diy-electronics",
+      "sound-design",
+      "experimental-music"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 78,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:43:19.872Z"
+  },
+  {
+    "id": "1ao5mw",
+    "title": "Remote Controlled OBS",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "The Remote Controlled OBS is a physical hardware controller designed to provide streamlined control over OBS Studio's streaming and recording functions. It features tactile buttons and rotary encoders that can directly manipulate scenes, audio levels, and streaming settings without requiring mouse/keyboard interaction. The device will connect to a computer via USB and act as a dedicated control surface for content creators and broadcasters.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "arduino",
+      "streaming",
+      "hardware-controller",
+      "iot",
+      "usb-hid"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 33.75,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:43:33.155Z"
+  },
+  {
+    "id": "d6k8j1",
+    "title": "Smart Glasses",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A DIY smart glasses project featuring an integrated display, camera, and microcontroller for a compact wearable computing platform. The device will provide visual information overlay, basic computational capabilities, and potential augmented reality functionality using compact, affordable hardware.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "wearable technology",
+      "esp32",
+      "raspberry pi",
+      "iot",
+      "hardware hacking"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 150,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:43:45.725Z"
+  },
+  {
+    "id": "mmwsch",
+    "title": "Meshtastic Device",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A Meshtastic Device is an off-grid, long-range mesh networking communication tool that enables decentralized communication using LoRa radio technology. The device allows users to send text messages and location data without cellular or internet infrastructure, making it ideal for emergency communication, outdoor activities, and remote areas.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "lora",
+      "mesh-network",
+      "iot",
+      "off-grid",
+      "communication"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 43,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:43:58.254Z"
+  },
+  {
+    "id": "ru7zbd",
+    "title": "Electronic Touch Synth",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "The Electronic Touch Synth is a custom electronic musical instrument featuring capacitive touch interface for sound generation. Users can create musical tones and electronic sounds by touching sensitive pads, with integrated audio amplification and speaker output. The device offers a hands-on, interactive musical synthesis experience at a workshop-level complexity.",
+    "thumbnailUrl": null,
+    "category": "music",
+    "tags": [
+      "synthesizer",
+      "electronics",
+      "audio",
+      "microcontroller",
+      "capacitive-touch"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 17,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:44:10.213Z"
+  },
+  {
+    "id": "3h7xt1",
+    "title": "DIY Oscilloscope",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A DIY digital oscilloscope designed to capture, display, and analyze electrical signals using a microcontroller-based system. The device will feature analog signal conditioning, analog-to-digital conversion, and a graphical display for visualizing waveforms and voltage measurements.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "electronics",
+      "microcontroller",
+      "measurement",
+      "diy",
+      "embedded-systems"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 58,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:44:22.774Z"
+  },
+  {
+    "id": "8z15mh",
+    "title": "DIY Bitcoin Wallet",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A DIY hardware Bitcoin wallet designed for secure cryptocurrency storage with offline transaction signing capabilities. The device will use a secure microcontroller with a hardware security element to protect private keys and enable safe crypto management through a compact, user-friendly interface.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "cryptocurrency",
+      "hardware-wallet",
+      "embedded-systems",
+      "3d-printing",
+      "security"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 38,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:44:35.591Z"
+  },
+  {
+    "id": "e8nyvq",
+    "title": "Thermal Printer + API",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A thermal printer system controlled via an API, allowing remote printing of receipts, messages, and images. The project leverages an ESP32 microcontroller to receive print commands and interface with a thermal printer module, enabling flexible and networked printing capabilities.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "esp32",
+      "iot",
+      "thermal-printing",
+      "embedded-systems",
+      "networking"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 78,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:44:47.349Z"
+  },
+  {
+    "id": "99pi8v",
+    "title": "Laser Microphone",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A laser microphone is an advanced optical surveillance device that uses a focused laser beam to detect and reconstruct sound vibrations from distant surfaces. By measuring microscopic surface movements caused by acoustic waves, the device can remotely capture audio from windows, walls, or other reflective surfaces without physical contact.",
+    "thumbnailUrl": null,
+    "category": "security",
+    "tags": [
+      "optical surveillance",
+      "signal processing",
+      "electronics",
+      "laser technology",
+      "acoustic detection"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 225,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:44:58.339Z"
+  },
+  {
+    "id": "7zgd67",
+    "title": "Laser from DVD",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "This project involves extracting and repurposing a laser diode from a DVD drive to create a functional visible laser system. The process requires carefully removing the laser diode from the drive mechanism, designing an appropriate driver circuit, and integrating proper cooling and optical focusing components to transform the laser into a usable device.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "electronics",
+      "diy",
+      "laser",
+      "hardware-hacking",
+      "optics"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 33,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:45:10.938Z"
+  },
+  {
+    "id": "x8bgsu",
+    "title": "Headphone Amp",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A portable headphone amplifier designed to enhance audio quality and provide additional volume for high-impedance headphones. The device will utilize a high-performance op-amp for clean signal amplification and feature a compact, battery-powered design with volume control.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "audio",
+      "electronics",
+      "portable",
+      "amplifier",
+      "diy-hardware"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 30.4,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:45:23.471Z"
+  },
+  {
+    "id": "dds4ve",
+    "title": "Vinyl Lathe",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A DIY vinyl record cutting lathe designed for home audio enthusiasts to create custom vinyl records. This project involves modifying a turntable with a specialized cutting head and precision amplification system to transform audio sources into physical vinyl records.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "audio",
+      "diy",
+      "music-technology",
+      "electronics",
+      "analog-recording"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 1075,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:45:35.163Z"
+  },
+  {
+    "id": "we4pvm",
+    "title": "Sesame Robot",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "Sesame Robot is an open-source robotic project designed to create a customizable, 3D-printable mobile robot platform. The robot can be configured for various purposes such as education, research, or hobby exploration, utilizing modular components and accessible manufacturing techniques.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "robotics",
+      "3d-printing",
+      "open-source",
+      "microcontroller",
+      "diy"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 78,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:45:47.281Z"
+  },
+  {
+    "id": "rbrplc",
+    "title": "DIY Subwoofer",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "This project involves building a high-performance DIY subwoofer from scratch using precision CNC-cut MDF cabinet and carefully selected audio components. The goal is to create a custom, professional-grade subwoofer with superior sound quality and aesthetic design tailored to personal audio specifications.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "audio",
+      "diy",
+      "cnc",
+      "woodworking",
+      "electronics"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 325,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:45:59.422Z"
+  },
+  {
+    "id": "83gbta",
+    "title": "Simtrace",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "Simtrace is a specialized hardware device for tracing and analyzing SIM card communications in telecom security research. The project aims to develop a USB-connected tool that can intercept and log SIM card interactions, providing researchers with detailed insights into mobile network protocols and potential vulnerabilities.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "telecom",
+      "security research",
+      "hardware",
+      "usb",
+      "sim card"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 110,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:46:11.592Z"
+  },
+  {
+    "id": "hgzhjm",
+    "title": "Portable Wii",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "The Portable Wii project aims to create a compact, handheld version of the Nintendo Wii gaming console by miniaturizing core components and designing a custom portable enclosure. This mod will allow players to enjoy Wii games in a more mobile and convenient form factor, using a Wii motherboard, custom PCB, integrated screen, and portable power solution.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "gaming",
+      "hardware-mod",
+      "3d-printing",
+      "console-hack",
+      "portable-gaming"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 180,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:46:23.456Z"
+  },
+  {
+    "id": "5fgyhu",
+    "title": "Flipdot Display",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A dynamic electromagnetic display panel using flipdot modules that can show text, graphics, or animations. The display will be controlled by custom driver electronics and a microcontroller, allowing flexible visual output with a distinctive mechanical update mechanism.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "display",
+      "arduino",
+      "hardware",
+      "retro-tech",
+      "embedded-systems"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 160,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:46:35.423Z"
+  },
+  {
+    "id": "i0drgb",
+    "title": "Dream Recorder",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "Dream Recorder is a wearable neurological device designed to capture and analyze brain activity during sleep, specifically targeting dream state detection and recording. The system uses EEG electrodes to monitor brain waves, processes these signals through a specialized board, and stores the dream state data for later review and potential psychological research.",
+    "thumbnailUrl": null,
+    "category": "ai",
+    "tags": [
+      "neurotechnology",
+      "eeg",
+      "wearable-tech",
+      "sleep-research",
+      "iot"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 410,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:46:49.130Z"
+  },
+  {
+    "id": "sd9b32",
+    "title": "Wigglegram Photobooth",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "Wigglegram Photobooth is an interactive photo experience that captures multiple camera angles simultaneously to create animated 3D-like images called wigglegrams. The system combines specialized hardware and software to synchronize camera shots and generate dynamic, animated photo memories. Users can quickly create engaging visual content suitable for social media sharing.",
+    "thumbnailUrl": null,
+    "category": "software",
+    "tags": [
+      "photobooth",
+      "computer-vision",
+      "multimedia",
+      "raspberry-pi",
+      "camera-array"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 215,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:47:01.482Z"
+  },
+  {
+    "id": "7mfnx7",
+    "title": "Insect Detect",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "Insect Detect is an automated computer vision system designed to identify and classify insect species using machine learning and camera imaging. The system will capture high-resolution images of insects in outdoor environments and use AI algorithms to provide real-time species recognition and tracking.",
+    "thumbnailUrl": null,
+    "category": "ai",
+    "tags": [
+      "computer-vision",
+      "machine-learning",
+      "raspberry-pi",
+      "iot",
+      "wildlife-monitoring"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 339,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:47:14.761Z"
+  },
+  {
+    "id": "yn01hf",
+    "title": "WiFi Viewer",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "WiFi Viewer is a portable device that captures and visualizes real-time WiFi network information and signal characteristics. The device scans local wireless networks, displaying details like signal strength, channel occupancy, network names, and security types on an integrated display.",
+    "thumbnailUrl": null,
+    "category": "security",
+    "tags": [
+      "esp32",
+      "wifi",
+      "iot",
+      "network-analysis",
+      "hardware-project"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 36,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:47:26.531Z"
+  },
+  {
+    "id": "v227o5",
+    "title": "Satellite Finder",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "The Satellite Finder is a portable electronic device designed to help amateur astronomers, radio enthusiasts, and satellite trackers locate and monitor satellites in real-time. It combines Software Defined Radio (SDR) technology with GPS positioning and a user-friendly display to provide precise satellite tracking capabilities.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "satellite",
+      "sdr",
+      "radio",
+      "gps",
+      "electronics"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 245,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:47:39.243Z"
+  },
+  {
+    "id": "483tlo",
+    "title": "Modded Casio",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A custom firmware and hardware modification project for a Casio calculator or watch to enhance its capabilities beyond stock functionality. The project aims to add new features, improve display readability, or integrate additional sensors and computing capabilities into an existing device.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "hardware-mod",
+      "reverse-engineering",
+      "embedded-systems",
+      "firmware-hacking",
+      "electronics"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": null,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:47:50.677Z"
+  },
+  {
+    "id": "ehfh1q",
+    "title": "DIY AI Gardener",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "Kerby AI is an automated garden monitoring and maintenance system that uses sensors and a Raspberry Pi to track plant health, soil conditions, and environmental factors. The system can autonomously monitor moisture levels, capture plant growth imagery, and trigger watering mechanisms based on real-time data and predictive algorithms.",
+    "thumbnailUrl": null,
+    "category": "ai",
+    "tags": [
+      "raspberry-pi",
+      "ai",
+      "iot",
+      "gardening",
+      "automation"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 160,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:48:04.858Z"
+  },
+  {
+    "id": "qrv7el",
+    "title": "Pico Glitcher",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "Pico Glitcher is a portable voltage glitching device designed for hardware security research and vulnerability testing. The tool uses a Raspberry Pi Pico to generate precise voltage manipulation signals that can be used to exploit hardware security weaknesses in embedded systems and microcontrollers.",
+    "thumbnailUrl": null,
+    "category": "security",
+    "tags": [
+      "hardware security",
+      "raspberry pi",
+      "embedded systems",
+      "security research",
+      "electronics"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 29,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:48:16.062Z"
+  },
+  {
+    "id": "l02rab",
+    "title": "DIY VR & Body Tracking",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A DIY body tracking system using IMU sensors and ESP32 modules for affordable virtual reality tracking. The project aims to create a low-cost solution for full body tracking using 3D printed cases and wireless sensor modules that can integrate with VR systems.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "virtual-reality",
+      "iot",
+      "esp32",
+      "3d-printing",
+      "sensors"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 38,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:48:27.429Z"
+  },
+  {
+    "id": "au86xi",
+    "title": "DIY DJ Controller",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "The SC1000 is a portable, customizable DJ controller designed for mobile DJs and electronic music performers. It uses Arduino/Teensy for MIDI control and features rotary encoders, buttons, and faders for live performance manipulation. The compact, custom-designed enclosure makes it ideal for travel and live performance environments.",
+    "thumbnailUrl": null,
+    "category": "music",
+    "tags": [
+      "arduino",
+      "midi",
+      "diy",
+      "music-tech",
+      "electronics"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 57,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:48:42.086Z"
+  },
+  {
+    "id": "jfny5",
+    "title": "RAMN Car Hack",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "The RAMN Car Hack project is a specialized automotive security research platform for analyzing and testing vehicle electronic control units (ECUs). It provides a USB CAN FD interface with OBD-II connectivity to enable detailed investigation of automotive communication protocols and potential cybersecurity vulnerabilities.",
+    "thumbnailUrl": null,
+    "category": "security",
+    "tags": [
+      "automotive",
+      "cybersecurity",
+      "can-bus",
+      "reverse-engineering",
+      "hardware-hacking"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": null,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:48:53.301Z"
+  },
+  {
+    "id": "tsk5t3",
+    "title": "Furby Hack",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "The Furby Hack project involves replacing the stock electronics of a Furby toy with a custom microcontroller to enable enhanced functionality and programmable behaviors. By integrating new sensors and firmware, the modified Furby can be transformed into a more interactive and technologically advanced companion device with expanded capabilities.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "hardware-hack",
+      "microcontroller",
+      "embedded-systems",
+      "robotics",
+      "toy-modification"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 60,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:49:04.943Z"
+  },
+  {
+    "id": "oi230a",
+    "title": "Omibo Personal Assistant",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "Omibo is an AI-powered personal assistant application designed to provide intelligent, context-aware support across multiple digital platforms. The application will leverage advanced natural language processing and machine learning to understand user needs, manage tasks, and provide personalized recommendations and assistance.",
+    "thumbnailUrl": null,
+    "category": "ai",
+    "tags": [
+      "ai",
+      "machine learning",
+      "personal assistant",
+      "software development",
+      "mobile app"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": null,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:49:16.793Z"
+  },
+  {
+    "id": "uqn1pg",
+    "title": "Datamosh Video Stream",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "Datamosh Video Stream is a real-time video processing software that generates glitch art effects by algorithmically manipulating video stream data. The application will allow users to dynamically apply datamoshing techniques to live video inputs, creating unique visual distortions and transformative digital art experiences.",
+    "thumbnailUrl": null,
+    "category": "software",
+    "tags": [
+      "video processing",
+      "glitch art",
+      "real-time graphics",
+      "digital art",
+      "live streaming"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": null,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:49:27.826Z"
+  },
+  {
+    "id": "l8zkfx",
+    "title": "Prolink CDJ Visuals",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "Prolink CDJ Visuals is a live visual performance software that synchronizes graphical displays with Pioneer CDJ decks using the Prolink network protocol. The application will dynamically generate real-time visual effects and animations based on track metadata, deck status, and musical characteristics, providing VJs and DJs with an integrated visual performance tool.",
+    "thumbnailUrl": null,
+    "category": "software",
+    "tags": [
+      "audio-visual",
+      "midi",
+      "music-visualization",
+      "dj-software",
+      "real-time graphics"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": null,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:49:40.772Z"
+  },
+  {
+    "id": "b9rhs3",
+    "title": "Light Bulb Minecraft Server",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A minimal Minecraft server implementation running on an embedded Linux-capable smart light bulb, demonstrating extreme hardware efficiency. The project aims to transform a typically single-purpose IoT device into a functional game server, pushing the boundaries of embedded system capabilities.",
+    "thumbnailUrl": null,
+    "category": "hardware",
+    "tags": [
+      "embedded-linux",
+      "minecraft",
+      "iot",
+      "linux",
+      "networking"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 10,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:49:52.014Z"
+  },
+  {
+    "id": "jespkw",
+    "title": "Jailbreak iPhone",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "A security research project focused on reverse engineering iOS firmware and exploring potential vulnerabilities in Apple's mobile operating system. The goal is to understand iOS system internals through systematic jailbreak research, developing techniques to bypass system restrictions and gain root-level access to iOS devices.",
+    "thumbnailUrl": null,
+    "category": "security",
+    "tags": [
+      "ios",
+      "mobile security",
+      "reverse engineering",
+      "firmware research",
+      "vulnerability analysis"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 2600,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:50:03.593Z"
+  },
+  {
+    "id": "qinngr",
+    "title": "Ethereum Node",
+    "source": "manual",
+    "sourceUrl": "",
+    "description": "An Ethereum node is a crucial piece of infrastructure that helps maintain the Ethereum blockchain network by storing and validating the complete transaction history. This dedicated hardware setup will participate in blockchain consensus, validate transactions, and contribute to the overall decentralization and resilience of the Ethereum network. Running a node allows direct interaction with the blockchain without relying on third-party services.",
+    "thumbnailUrl": null,
+    "category": "software",
+    "tags": [
+      "blockchain",
+      "ethereum",
+      "cryptocurrency",
+      "networking",
+      "linux"
+    ],
+    "hasBom": true,
+    "estimatedBomCostEur": 340,
+    "isBookmarked": false,
+    "scrapedAt": "2026-02-16T11:50:15.052Z"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "source": "devpost",
+    "type": "hackathon",
+    "timestamp": "2026-02-15T15:43:42.681Z",
+    "itemsFound": 0,
+    "status": "success"
+  },
+  {
+    "source": "mlh",
+    "type": "hackathon",
+    "timestamp": "2026-02-15T15:43:48.360Z",
+    "itemsFound": 0,
+    "status": "success"
+  },
+  {
+    "source": "eventbrite",
+    "type": "hackathon",
+    "timestamp": "2026-02-15T15:43:48.957Z",
+    "itemsFound": 0,
+    "status": "success"
+  },
+  {
+    "source": "devpost",
+    "type": "hackathon",
+    "timestamp": "2026-02-16T11:38:44.029Z",
+    "itemsFound": 0,
+    "status": "success"
+  },
+  {
+    "source": "mlh",
+    "type": "hackathon",
+    "timestamp": "2026-02-16T11:38:48.746Z",
+    "itemsFound": 0,
+    "status": "success"
+  },
+  {
+    "source": "eventbrite",
+    "type": "hackathon",
+    "timestamp": "2026-02-16T11:38:49.328Z",
+    "itemsFound": 0,
+    "status": "success"
+  }
+]

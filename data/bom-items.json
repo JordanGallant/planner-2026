@@ -1,0 +1,2532 @@
+[
+  {
+    "projectId": "rv2wfu",
+    "componentName": "Intel i5-10400 CPU",
+    "quantity": 1,
+    "specifications": "6-core, 2.9 GHz base clock, LGA 1200 socket",
+    "estimatedPriceEur": 180,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Intel%20i5-10400%20CPU",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Intel%20i5-10400%20CPU",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Intel%20i5-10400%20CPU"
+  },
+  {
+    "projectId": "rv2wfu",
+    "componentName": "AMD RX 570 GPU",
+    "quantity": 1,
+    "specifications": "4GB GDDR5, PCIe 3.0",
+    "estimatedPriceEur": 150,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=AMD%20RX%20570%20GPU",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=AMD%20RX%20570%20GPU",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=AMD%20RX%20570%20GPU"
+  },
+  {
+    "projectId": "rv2wfu",
+    "componentName": "Asrock B550 Pro4 Motherboard",
+    "quantity": 1,
+    "specifications": "AMD B550 Socket AM4 ATX",
+    "estimatedPriceEur": 120,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Asrock%20B550%20Pro4%20Motherboard",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Asrock%20B550%20Pro4%20Motherboard",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Asrock%20B550%20Pro4%20Motherboard"
+  },
+  {
+    "projectId": "rv2wfu",
+    "componentName": "RAM",
+    "quantity": 1,
+    "specifications": "16GB DDR4",
+    "estimatedPriceEur": 70,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=RAM",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=RAM",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=RAM"
+  },
+  {
+    "projectId": "rv2wfu",
+    "componentName": "NVMe SSD",
+    "quantity": 1,
+    "specifications": "500GB PCIe Gen3",
+    "estimatedPriceEur": 60,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=NVMe%20SSD",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=NVMe%20SSD",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=NVMe%20SSD"
+  },
+  {
+    "projectId": "rv2wfu",
+    "componentName": "Power Supply",
+    "quantity": 1,
+    "specifications": "650W, 80+ Bronze certified",
+    "estimatedPriceEur": 80,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Power%20Supply",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Power%20Supply",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Power%20Supply"
+  },
+  {
+    "projectId": "rv2wfu",
+    "componentName": "ATX Mid-Tower Case",
+    "quantity": 1,
+    "specifications": "ATX form factor",
+    "estimatedPriceEur": 70,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=ATX%20Mid-Tower%20Case",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=ATX%20Mid-Tower%20Case",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=ATX%20Mid-Tower%20Case"
+  },
+  {
+    "projectId": "76yxeh",
+    "componentName": "Arduino Board",
+    "quantity": 1,
+    "specifications": "Compatible microcontroller for CNC control",
+    "estimatedPriceEur": 25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Arduino%20Board",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Arduino%20Board",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Arduino%20Board"
+  },
+  {
+    "projectId": "76yxeh",
+    "componentName": "NEMA 17 Stepper Motor",
+    "quantity": 2,
+    "specifications": "Precision CNC motor",
+    "estimatedPriceEur": 20,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=NEMA%2017%20Stepper%20Motor",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=NEMA%2017%20Stepper%20Motor",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=NEMA%2017%20Stepper%20Motor"
+  },
+  {
+    "projectId": "76yxeh",
+    "componentName": "GT2 Timing Belt",
+    "quantity": 2,
+    "specifications": "Closed loop, for precise motion transmission",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=GT2%20Timing%20Belt",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=GT2%20Timing%20Belt",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=GT2%20Timing%20Belt"
+  },
+  {
+    "projectId": "76yxeh",
+    "componentName": "GT2 Pulley",
+    "quantity": 4,
+    "specifications": "Compatible with GT2 belt, mounting for stepper motors",
+    "estimatedPriceEur": 5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=GT2%20Pulley",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=GT2%20Pulley",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=GT2%20Pulley"
+  },
+  {
+    "projectId": "76yxeh",
+    "componentName": "Servo Motor",
+    "quantity": 1,
+    "specifications": "For pen lift mechanism",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Servo%20Motor",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Servo%20Motor",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Servo%20Motor"
+  },
+  {
+    "projectId": "76yxeh",
+    "componentName": "Aluminum Extrusion Frame",
+    "quantity": 1,
+    "specifications": "Structural frame for plotter",
+    "estimatedPriceEur": 50,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Aluminum%20Extrusion%20Frame",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Aluminum%20Extrusion%20Frame",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Aluminum%20Extrusion%20Frame"
+  },
+  {
+    "projectId": "76yxeh",
+    "componentName": "Motor Driver",
+    "quantity": 2,
+    "specifications": "Stepper motor controller board",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Motor%20Driver",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Motor%20Driver",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Motor%20Driver"
+  },
+  {
+    "projectId": "76yxeh",
+    "componentName": "Pen Holder",
+    "quantity": 1,
+    "specifications": "Mounting mechanism for drawing instrument",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Pen%20Holder",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Pen%20Holder",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Pen%20Holder"
+  },
+  {
+    "projectId": "x7db01",
+    "componentName": "High-Precision ADC",
+    "quantity": 1,
+    "specifications": "Multichannel, compatible with OpenEEG protocol",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=High-Precision%20ADC",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=High-Precision%20ADC",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=High-Precision%20ADC"
+  },
+  {
+    "projectId": "x7db01",
+    "componentName": "Low-Noise Analog Front-End Circuit",
+    "quantity": 1,
+    "specifications": "SMT design, neural signal conditioning",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Low-Noise%20Analog%20Front-End%20Circuit",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Low-Noise%20Analog%20Front-End%20Circuit",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Low-Noise%20Analog%20Front-End%20Circuit"
+  },
+  {
+    "projectId": "x7db01",
+    "componentName": "Microcontroller",
+    "quantity": 1,
+    "specifications": "With DSP capabilities, OpenBCI compatible",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Microcontroller",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Microcontroller",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Microcontroller"
+  },
+  {
+    "projectId": "x7db01",
+    "componentName": "Electrode Input Stage Circuit",
+    "quantity": 1,
+    "specifications": "Multi-channel, medical grade",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Electrode%20Input%20Stage%20Circuit",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Electrode%20Input%20Stage%20Circuit",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Electrode%20Input%20Stage%20Circuit"
+  },
+  {
+    "projectId": "x7db01",
+    "componentName": "USB/Bluetooth Communication Module",
+    "quantity": 1,
+    "specifications": "Low-power, wireless data transmission",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=USB%2FBluetooth%20Communication%20Module",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=USB%2FBluetooth%20Communication%20Module",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=USB%2FBluetooth%20Communication%20Module"
+  },
+  {
+    "projectId": "x7db01",
+    "componentName": "Rechargeable Battery",
+    "quantity": 1,
+    "specifications": "Lithium-ion, compact form factor",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Rechargeable%20Battery",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Rechargeable%20Battery",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Rechargeable%20Battery"
+  },
+  {
+    "projectId": "x7db01",
+    "componentName": "Custom PCB",
+    "quantity": 1,
+    "specifications": "Multilayer, SMT compatible, OpenBCI form factor",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Custom%20PCB",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Custom%20PCB",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Custom%20PCB"
+  },
+  {
+    "projectId": "dbmp02",
+    "componentName": "Raspberry Pi Zero W",
+    "quantity": 1,
+    "specifications": "Wireless, compact single-board computer",
+    "estimatedPriceEur": 12.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Raspberry%20Pi%20Zero%20W",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Raspberry%20Pi%20Zero%20W",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Raspberry%20Pi%20Zero%20W"
+  },
+  {
+    "projectId": "dbmp02",
+    "componentName": "E-ink Display",
+    "quantity": 1,
+    "specifications": "Low-power display module",
+    "estimatedPriceEur": 25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=E-ink%20Display",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=E-ink%20Display",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=E-ink%20Display"
+  },
+  {
+    "projectId": "dbmp02",
+    "componentName": "MicroSD Card",
+    "quantity": 1,
+    "specifications": "16GB or higher, Class 10",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=MicroSD%20Card",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=MicroSD%20Card",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=MicroSD%20Card"
+  },
+  {
+    "projectId": "dbmp02",
+    "componentName": "External WiFi Antenna",
+    "quantity": 1,
+    "specifications": "High-gain, omnidirectional",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=External%20WiFi%20Antenna",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=External%20WiFi%20Antenna",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=External%20WiFi%20Antenna"
+  },
+  {
+    "projectId": "dbmp02",
+    "componentName": "Li-Po Battery",
+    "quantity": 1,
+    "specifications": "3.7V, rechargeable",
+    "estimatedPriceEur": 8.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Li-Po%20Battery",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Li-Po%20Battery",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Li-Po%20Battery"
+  },
+  {
+    "projectId": "dbmp02",
+    "componentName": "Compact Enclosure",
+    "quantity": 1,
+    "specifications": "Custom or 3D-printed case",
+    "estimatedPriceEur": 5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Compact%20Enclosure",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Compact%20Enclosure",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Compact%20Enclosure"
+  },
+  {
+    "projectId": "p0j6c9",
+    "componentName": "Raspberry Pi",
+    "quantity": 1,
+    "specifications": "Single board computer, suitable for Roomba modification",
+    "estimatedPriceEur": 45,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Raspberry%20Pi",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Raspberry%20Pi",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Raspberry%20Pi"
+  },
+  {
+    "projectId": "p0j6c9",
+    "componentName": "Custom PCB",
+    "quantity": 1,
+    "specifications": "Custom designed interface board for Roomba hack",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Custom%20PCB",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Custom%20PCB",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Custom%20PCB"
+  },
+  {
+    "projectId": "p0j6c9",
+    "componentName": "IMU/Accelerometer",
+    "quantity": 1,
+    "specifications": "Inertial measurement unit for navigation",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=IMU%2FAccelerometer",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=IMU%2FAccelerometer",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=IMU%2FAccelerometer"
+  },
+  {
+    "projectId": "p0j6c9",
+    "componentName": "LiPo Battery",
+    "quantity": 1,
+    "specifications": "Lithium polymer battery for power",
+    "estimatedPriceEur": 25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=LiPo%20Battery",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=LiPo%20Battery",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=LiPo%20Battery"
+  },
+  {
+    "projectId": "p0j6c9",
+    "componentName": "Distance Sensors",
+    "quantity": 2,
+    "specifications": "Proximity/ranging sensors for navigation",
+    "estimatedPriceEur": 20,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Distance%20Sensors",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Distance%20Sensors",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Distance%20Sensors"
+  },
+  {
+    "projectId": "p0j6c9",
+    "componentName": "ESP32 Microcontroller",
+    "quantity": 1,
+    "specifications": "Wireless microcontroller for additional processing",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=ESP32%20Microcontroller",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=ESP32%20Microcontroller",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=ESP32%20Microcontroller"
+  },
+  {
+    "projectId": "tetluv",
+    "componentName": "ESP32-CAM Module",
+    "quantity": 1,
+    "specifications": "WiFi-enabled camera board with microcontroller",
+    "estimatedPriceEur": 10.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=ESP32-CAM%20Module",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=ESP32-CAM%20Module",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=ESP32-CAM%20Module"
+  },
+  {
+    "projectId": "tetluv",
+    "componentName": "Omnidirectional WiFi Antenna",
+    "quantity": 1,
+    "specifications": "External WiFi antenna for improved signal range",
+    "estimatedPriceEur": 5.25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Omnidirectional%20WiFi%20Antenna",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Omnidirectional%20WiFi%20Antenna",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Omnidirectional%20WiFi%20Antenna"
+  },
+  {
+    "projectId": "tetluv",
+    "componentName": "Rechargeable Li-Po Battery",
+    "quantity": 1,
+    "specifications": "Lithium Polymer battery for portable power",
+    "estimatedPriceEur": 12.75,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Rechargeable%20Li-Po%20Battery",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Rechargeable%20Li-Po%20Battery",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Rechargeable%20Li-Po%20Battery"
+  },
+  {
+    "projectId": "tetluv",
+    "componentName": "3D Printed Enclosure",
+    "quantity": 1,
+    "specifications": "Custom protective case for electronics",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=3D%20Printed%20Enclosure",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=3D%20Printed%20Enclosure",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=3D%20Printed%20Enclosure"
+  },
+  {
+    "projectId": "tetluv",
+    "componentName": "Micro SD Card",
+    "quantity": 1,
+    "specifications": "Storage for images and video recordings",
+    "estimatedPriceEur": 8.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Micro%20SD%20Card",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Micro%20SD%20Card",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Micro%20SD%20Card"
+  },
+  {
+    "projectId": "tetluv",
+    "componentName": "USB Programming Adapter",
+    "quantity": 1,
+    "specifications": "USB-to-serial adapter for programming ESP32",
+    "estimatedPriceEur": 7.25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=USB%20Programming%20Adapter",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=USB%20Programming%20Adapter",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=USB%20Programming%20Adapter"
+  },
+  {
+    "projectId": "a1tcro",
+    "componentName": "Drone Frame",
+    "quantity": 1,
+    "specifications": "Racing/FPV configuration, carbon fiber",
+    "estimatedPriceEur": 80,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Drone%20Frame",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Drone%20Frame",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Drone%20Frame"
+  },
+  {
+    "projectId": "a1tcro",
+    "componentName": "Electronic Speed Controllers (ESCs)",
+    "quantity": 4,
+    "specifications": "30A, compatible with brushless motors",
+    "estimatedPriceEur": 60,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Electronic%20Speed%20Controllers%20(ESCs)",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Electronic%20Speed%20Controllers%20(ESCs)",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Electronic%20Speed%20Controllers%20(ESCs)"
+  },
+  {
+    "projectId": "a1tcro",
+    "componentName": "Brushless Motors",
+    "quantity": 4,
+    "specifications": "2300KV, lightweight racing configuration",
+    "estimatedPriceEur": 100,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Brushless%20Motors",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Brushless%20Motors",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Brushless%20Motors"
+  },
+  {
+    "projectId": "a1tcro",
+    "componentName": "FPV Camera",
+    "quantity": 1,
+    "specifications": "High resolution, low latency",
+    "estimatedPriceEur": 50,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=FPV%20Camera",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=FPV%20Camera",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=FPV%20Camera"
+  },
+  {
+    "projectId": "a1tcro",
+    "componentName": "Video Transmitter",
+    "quantity": 1,
+    "specifications": "5.8GHz, adjustable power output",
+    "estimatedPriceEur": 40,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Video%20Transmitter",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Video%20Transmitter",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Video%20Transmitter"
+  },
+  {
+    "projectId": "a1tcro",
+    "componentName": "FPV Goggles",
+    "quantity": 1,
+    "specifications": "Diversity receiver, HD video",
+    "estimatedPriceEur": 250,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=FPV%20Goggles",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=FPV%20Goggles",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=FPV%20Goggles"
+  },
+  {
+    "projectId": "a1tcro",
+    "componentName": "Propellers",
+    "quantity": 4,
+    "specifications": "5-inch racing props, carbon fiber reinforced",
+    "estimatedPriceEur": 20,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Propellers",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Propellers",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Propellers"
+  },
+  {
+    "projectId": "a1tcro",
+    "componentName": "LiPo Battery",
+    "quantity": 1,
+    "specifications": "4S, 1500mAh, 100C discharge rate",
+    "estimatedPriceEur": 45,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=LiPo%20Battery",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=LiPo%20Battery",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=LiPo%20Battery"
+  },
+  {
+    "projectId": "ckqvfc",
+    "componentName": "Cassette Mechanism",
+    "quantity": 1,
+    "specifications": "Standard audio cassette player/recorder mechanism",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Cassette%20Mechanism",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Cassette%20Mechanism",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Cassette%20Mechanism"
+  },
+  {
+    "projectId": "ckqvfc",
+    "componentName": "Audio Delay Module",
+    "quantity": 1,
+    "specifications": "Analog audio delay circuit",
+    "estimatedPriceEur": 25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Audio%20Delay%20Module",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Audio%20Delay%20Module",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Audio%20Delay%20Module"
+  },
+  {
+    "projectId": "ckqvfc",
+    "componentName": "Analog Switches",
+    "quantity": 2,
+    "specifications": "Electronic switching for circuit bending",
+    "estimatedPriceEur": 5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Analog%20Switches",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Analog%20Switches",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Analog%20Switches"
+  },
+  {
+    "projectId": "ckqvfc",
+    "componentName": "Potentiometers",
+    "quantity": 3,
+    "specifications": "Variable resistors for signal modulation",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Potentiometers",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Potentiometers",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Potentiometers"
+  },
+  {
+    "projectId": "ckqvfc",
+    "componentName": "Op-Amp Circuit",
+    "quantity": 1,
+    "specifications": "Operational amplifier for signal processing",
+    "estimatedPriceEur": 8,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Op-Amp%20Circuit",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Op-Amp%20Circuit",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Op-Amp%20Circuit"
+  },
+  {
+    "projectId": "ckqvfc",
+    "componentName": "Audio Jack",
+    "quantity": 2,
+    "specifications": "Input/output audio connection",
+    "estimatedPriceEur": 5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Audio%20Jack",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Audio%20Jack",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Audio%20Jack"
+  },
+  {
+    "projectId": "ckqvfc",
+    "componentName": "Breadboard",
+    "quantity": 1,
+    "specifications": "Prototyping board for circuit assembly",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Breadboard",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Breadboard",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Breadboard"
+  },
+  {
+    "projectId": "1ao5mw",
+    "componentName": "Arduino Pro Micro",
+    "quantity": 1,
+    "specifications": "ATmega32U4 microcontroller, 5V/16MHz",
+    "estimatedPriceEur": 8.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Arduino%20Pro%20Micro",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Arduino%20Pro%20Micro",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Arduino%20Pro%20Micro"
+  },
+  {
+    "projectId": "1ao5mw",
+    "componentName": "Mechanical Switches",
+    "quantity": 8,
+    "specifications": "Tactile momentary push buttons",
+    "estimatedPriceEur": 0.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Mechanical%20Switches",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Mechanical%20Switches",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Mechanical%20Switches"
+  },
+  {
+    "projectId": "1ao5mw",
+    "componentName": "Rotary Encoders",
+    "quantity": 4,
+    "specifications": "Incremental rotary encoder with push button",
+    "estimatedPriceEur": 2.25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Rotary%20Encoders",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Rotary%20Encoders",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Rotary%20Encoders"
+  },
+  {
+    "projectId": "1ao5mw",
+    "componentName": "OLED Display",
+    "quantity": 1,
+    "specifications": "I2C, 0.96 inch, 128x64 pixels",
+    "estimatedPriceEur": 6,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=OLED%20Display",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=OLED%20Display",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=OLED%20Display"
+  },
+  {
+    "projectId": "1ao5mw",
+    "componentName": "USB Type-C Connector",
+    "quantity": 1,
+    "specifications": "USB 2.0, through-hole",
+    "estimatedPriceEur": 1.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=USB%20Type-C%20Connector",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=USB%20Type-C%20Connector",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=USB%20Type-C%20Connector"
+  },
+  {
+    "projectId": "1ao5mw",
+    "componentName": "Custom PCB",
+    "quantity": 1,
+    "specifications": "Multilayer, FR-4 material",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Custom%20PCB",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Custom%20PCB",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Custom%20PCB"
+  },
+  {
+    "projectId": "d6k8j1",
+    "componentName": "ESP32 Microcontroller",
+    "quantity": 1,
+    "specifications": "Wireless enabled microcontroller",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=ESP32%20Microcontroller",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=ESP32%20Microcontroller",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=ESP32%20Microcontroller"
+  },
+  {
+    "projectId": "d6k8j1",
+    "componentName": "Raspberry Pi Zero",
+    "quantity": 1,
+    "specifications": "Compact single board computer",
+    "estimatedPriceEur": 20,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Raspberry%20Pi%20Zero",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Raspberry%20Pi%20Zero",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Raspberry%20Pi%20Zero"
+  },
+  {
+    "projectId": "d6k8j1",
+    "componentName": "OLED Display",
+    "quantity": 1,
+    "specifications": "Small form factor display module",
+    "estimatedPriceEur": 25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=OLED%20Display",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=OLED%20Display",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=OLED%20Display"
+  },
+  {
+    "projectId": "d6k8j1",
+    "componentName": "Camera Module",
+    "quantity": 1,
+    "specifications": "Compact digital camera",
+    "estimatedPriceEur": 30,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Camera%20Module",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Camera%20Module",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Camera%20Module"
+  },
+  {
+    "projectId": "d6k8j1",
+    "componentName": "Li-Po Battery",
+    "quantity": 1,
+    "specifications": "Lightweight rechargeable battery",
+    "estimatedPriceEur": 20,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Li-Po%20Battery",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Li-Po%20Battery",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Li-Po%20Battery"
+  },
+  {
+    "projectId": "d6k8j1",
+    "componentName": "Lightweight Frame",
+    "quantity": 1,
+    "specifications": "Wearable glasses frame",
+    "estimatedPriceEur": 40,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Lightweight%20Frame",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Lightweight%20Frame",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Lightweight%20Frame"
+  },
+  {
+    "projectId": "mmwsch",
+    "componentName": "ESP32 LoRa Board",
+    "quantity": 1,
+    "specifications": "LILYGO T-Beam or Heltec LoRa 32",
+    "estimatedPriceEur": 25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=ESP32%20LoRa%20Board",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=ESP32%20LoRa%20Board",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=ESP32%20LoRa%20Board"
+  },
+  {
+    "projectId": "mmwsch",
+    "componentName": "Li-Po Battery",
+    "quantity": 1,
+    "specifications": "Rechargeable, compatible with ESP32 board",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Li-Po%20Battery",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Li-Po%20Battery",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Li-Po%20Battery"
+  },
+  {
+    "projectId": "mmwsch",
+    "componentName": "LoRa Antenna",
+    "quantity": 1,
+    "specifications": "LoRa-compatible antenna",
+    "estimatedPriceEur": 5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=LoRa%20Antenna",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=LoRa%20Antenna",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=LoRa%20Antenna"
+  },
+  {
+    "projectId": "mmwsch",
+    "componentName": "Enclosure",
+    "quantity": 1,
+    "specifications": "3D printed case",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Enclosure",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Enclosure",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Enclosure"
+  },
+  {
+    "projectId": "mmwsch",
+    "componentName": "USB-C Charging Module",
+    "quantity": 1,
+    "specifications": "USB-C charging interface",
+    "estimatedPriceEur": 3,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=USB-C%20Charging%20Module",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=USB-C%20Charging%20Module",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=USB-C%20Charging%20Module"
+  },
+  {
+    "projectId": "ru7zbd",
+    "componentName": "Custom PCB",
+    "quantity": 1,
+    "specifications": "Electronic Touch Synth circuit board",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Custom%20PCB",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Custom%20PCB",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Custom%20PCB"
+  },
+  {
+    "projectId": "ru7zbd",
+    "componentName": "ATmega328 Microcontroller",
+    "quantity": 1,
+    "specifications": "8-bit AVR microcontroller",
+    "estimatedPriceEur": 3.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=ATmega328%20Microcontroller",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=ATmega328%20Microcontroller",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=ATmega328%20Microcontroller"
+  },
+  {
+    "projectId": "ru7zbd",
+    "componentName": "Capacitive Touch Sensor",
+    "quantity": 1,
+    "specifications": "Touch sensing IC or module",
+    "estimatedPriceEur": 5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Capacitive%20Touch%20Sensor",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Capacitive%20Touch%20Sensor",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Capacitive%20Touch%20Sensor"
+  },
+  {
+    "projectId": "ru7zbd",
+    "componentName": "Audio Amplifier IC",
+    "quantity": 1,
+    "specifications": "Low-power audio amplifier",
+    "estimatedPriceEur": 2.75,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Audio%20Amplifier%20IC",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Audio%20Amplifier%20IC",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Audio%20Amplifier%20IC"
+  },
+  {
+    "projectId": "ru7zbd",
+    "componentName": "Speaker",
+    "quantity": 1,
+    "specifications": "Small 8-ohm speaker",
+    "estimatedPriceEur": 4.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Speaker",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Speaker",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Speaker"
+  },
+  {
+    "projectId": "ru7zbd",
+    "componentName": "Control Potentiometer",
+    "quantity": 2,
+    "specifications": "Linear panel mount, 10k ohm",
+    "estimatedPriceEur": 1.25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Control%20Potentiometer",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Control%20Potentiometer",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Control%20Potentiometer"
+  },
+  {
+    "projectId": "3h7xt1",
+    "componentName": "STM32 Microcontroller",
+    "quantity": 1,
+    "specifications": "High-performance ARM Cortex-M series",
+    "estimatedPriceEur": 12.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=STM32%20Microcontroller",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=STM32%20Microcontroller",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=STM32%20Microcontroller"
+  },
+  {
+    "projectId": "3h7xt1",
+    "componentName": "High-Speed ADC",
+    "quantity": 1,
+    "specifications": "12-bit or higher resolution, sampling rate >1 MSPS",
+    "estimatedPriceEur": 8.75,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=High-Speed%20ADC",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=High-Speed%20ADC",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=High-Speed%20ADC"
+  },
+  {
+    "projectId": "3h7xt1",
+    "componentName": "Operational Amplifier",
+    "quantity": 1,
+    "specifications": "High-bandwidth, low-noise",
+    "estimatedPriceEur": 5.25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Operational%20Amplifier",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Operational%20Amplifier",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Operational%20Amplifier"
+  },
+  {
+    "projectId": "3h7xt1",
+    "componentName": "TFT LCD Display",
+    "quantity": 1,
+    "specifications": "Color, 2.4-3.2 inch, SPI interface",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=TFT%20LCD%20Display",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=TFT%20LCD%20Display",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=TFT%20LCD%20Display"
+  },
+  {
+    "projectId": "3h7xt1",
+    "componentName": "Precision Voltage Reference",
+    "quantity": 1,
+    "specifications": "High-accuracy, low-drift",
+    "estimatedPriceEur": 6.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Precision%20Voltage%20Reference",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Precision%20Voltage%20Reference",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Precision%20Voltage%20Reference"
+  },
+  {
+    "projectId": "3h7xt1",
+    "componentName": "Signal Conditioning Circuit Components",
+    "quantity": 1,
+    "specifications": "Resistors, capacitors, op-amp support components",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Signal%20Conditioning%20Circuit%20Components",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Signal%20Conditioning%20Circuit%20Components",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Signal%20Conditioning%20Circuit%20Components"
+  },
+  {
+    "projectId": "8z15mh",
+    "componentName": "Secure Microcontroller with Hardware Security Element",
+    "quantity": 1,
+    "specifications": "Low-power MCU with embedded secure storage, crypto capabilities",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Secure%20Microcontroller%20with%20Hardware%20Security%20Element",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Secure%20Microcontroller%20with%20Hardware%20Security%20Element",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Secure%20Microcontroller%20with%20Hardware%20Security%20Element"
+  },
+  {
+    "projectId": "8z15mh",
+    "componentName": "OLED Display",
+    "quantity": 1,
+    "specifications": "Small monochrome OLED, I2C interface, 128x64 pixels",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=OLED%20Display",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=OLED%20Display",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=OLED%20Display"
+  },
+  {
+    "projectId": "8z15mh",
+    "componentName": "Tactile Buttons",
+    "quantity": 3,
+    "specifications": "Momentary push buttons for navigation/selection",
+    "estimatedPriceEur": 2,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Tactile%20Buttons",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Tactile%20Buttons",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Tactile%20Buttons"
+  },
+  {
+    "projectId": "8z15mh",
+    "componentName": "Lithium Polymer Battery",
+    "quantity": 1,
+    "specifications": "Rechargeable Li-Po, compact form factor",
+    "estimatedPriceEur": 8,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Lithium%20Polymer%20Battery",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Lithium%20Polymer%20Battery",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Lithium%20Polymer%20Battery"
+  },
+  {
+    "projectId": "8z15mh",
+    "componentName": "USB-C Connector",
+    "quantity": 1,
+    "specifications": "Female USB-C port for charging/data",
+    "estimatedPriceEur": 3,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=USB-C%20Connector",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=USB-C%20Connector",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=USB-C%20Connector"
+  },
+  {
+    "projectId": "8z15mh",
+    "componentName": "3D Printed Enclosure",
+    "quantity": 1,
+    "specifications": "Custom design, protective case",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=3D%20Printed%20Enclosure",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=3D%20Printed%20Enclosure",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=3D%20Printed%20Enclosure"
+  },
+  {
+    "projectId": "e8nyvq",
+    "componentName": "ESP32",
+    "quantity": 1,
+    "specifications": "WiFi-enabled microcontroller",
+    "estimatedPriceEur": 12.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=ESP32",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=ESP32",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=ESP32"
+  },
+  {
+    "projectId": "e8nyvq",
+    "componentName": "Thermal Printer Module",
+    "quantity": 1,
+    "specifications": "Receipt printer compatible with ESP32",
+    "estimatedPriceEur": 45,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Thermal%20Printer%20Module",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Thermal%20Printer%20Module",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Thermal%20Printer%20Module"
+  },
+  {
+    "projectId": "e8nyvq",
+    "componentName": "Power Supply",
+    "quantity": 1,
+    "specifications": "5V DC, suitable for ESP32 and thermal printer",
+    "estimatedPriceEur": 8,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Power%20Supply",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Power%20Supply",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Power%20Supply"
+  },
+  {
+    "projectId": "e8nyvq",
+    "componentName": "WiFi Antenna",
+    "quantity": 1,
+    "specifications": "External antenna for ESP32",
+    "estimatedPriceEur": 5.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=WiFi%20Antenna",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=WiFi%20Antenna",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=WiFi%20Antenna"
+  },
+  {
+    "projectId": "e8nyvq",
+    "componentName": "USB-to-Serial Adapter",
+    "quantity": 1,
+    "specifications": "For programming ESP32",
+    "estimatedPriceEur": 7,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=USB-to-Serial%20Adapter",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=USB-to-Serial%20Adapter",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=USB-to-Serial%20Adapter"
+  },
+  {
+    "projectId": "99pi8v",
+    "componentName": "Laser Diode",
+    "quantity": 1,
+    "specifications": "Focused beam, suitable for optical detection",
+    "estimatedPriceEur": 25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Laser%20Diode",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Laser%20Diode",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Laser%20Diode"
+  },
+  {
+    "projectId": "99pi8v",
+    "componentName": "Photodetector",
+    "quantity": 1,
+    "specifications": "High-sensitivity optical sensor",
+    "estimatedPriceEur": 40,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Photodetector",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Photodetector",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Photodetector"
+  },
+  {
+    "projectId": "99pi8v",
+    "componentName": "Signal Amplification Circuit",
+    "quantity": 1,
+    "specifications": "Low-noise audio amplifier",
+    "estimatedPriceEur": 35,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Signal%20Amplification%20Circuit",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Signal%20Amplification%20Circuit",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Signal%20Amplification%20Circuit"
+  },
+  {
+    "projectId": "99pi8v",
+    "componentName": "Precision Optical Lens",
+    "quantity": 1,
+    "specifications": "Narrow focus, high precision",
+    "estimatedPriceEur": 50,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Precision%20Optical%20Lens",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Precision%20Optical%20Lens",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Precision%20Optical%20Lens"
+  },
+  {
+    "projectId": "99pi8v",
+    "componentName": "Signal Processing Microcontroller",
+    "quantity": 1,
+    "specifications": "Digital signal processing capabilities",
+    "estimatedPriceEur": 45,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Signal%20Processing%20Microcontroller",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Signal%20Processing%20Microcontroller",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Signal%20Processing%20Microcontroller"
+  },
+  {
+    "projectId": "99pi8v",
+    "componentName": "Audio Output Stage",
+    "quantity": 1,
+    "specifications": "DAC and audio jack interface",
+    "estimatedPriceEur": 30,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Audio%20Output%20Stage",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Audio%20Output%20Stage",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Audio%20Output%20Stage"
+  },
+  {
+    "projectId": "7zgd67",
+    "componentName": "DVD Drive",
+    "quantity": 1,
+    "specifications": "Donor drive for laser diode extraction",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=DVD%20Drive",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=DVD%20Drive",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=DVD%20Drive"
+  },
+  {
+    "projectId": "7zgd67",
+    "componentName": "Laser Diode",
+    "quantity": 1,
+    "specifications": "From DVD drive optical pickup unit",
+    "estimatedPriceEur": 5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Laser%20Diode",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Laser%20Diode",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Laser%20Diode"
+  },
+  {
+    "projectId": "7zgd67",
+    "componentName": "Heatsink",
+    "quantity": 1,
+    "specifications": "Aluminum, suitable for laser diode cooling",
+    "estimatedPriceEur": 3,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Heatsink",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Heatsink",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Heatsink"
+  },
+  {
+    "projectId": "7zgd67",
+    "componentName": "Driver Circuit",
+    "quantity": 1,
+    "specifications": "Custom circuit for laser diode power regulation",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Driver%20Circuit",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Driver%20Circuit",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Driver%20Circuit"
+  },
+  {
+    "projectId": "7zgd67",
+    "componentName": "Optical Lens",
+    "quantity": 1,
+    "specifications": "Focusing lens for laser beam",
+    "estimatedPriceEur": 5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Optical%20Lens",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Optical%20Lens",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Optical%20Lens"
+  },
+  {
+    "projectId": "7zgd67",
+    "componentName": "Power Supply",
+    "quantity": 1,
+    "specifications": "Regulated DC power supply, 3-5V",
+    "estimatedPriceEur": 8,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Power%20Supply",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Power%20Supply",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Power%20Supply"
+  },
+  {
+    "projectId": "7zgd67",
+    "componentName": "Mounting Hardware",
+    "quantity": 1,
+    "specifications": "Screws, standoffs, mounting bracket",
+    "estimatedPriceEur": 2,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Mounting%20Hardware",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Mounting%20Hardware",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Mounting%20Hardware"
+  },
+  {
+    "projectId": "x8bgsu",
+    "componentName": "OPA2134 Op-Amp",
+    "quantity": 1,
+    "specifications": "High-performance audio operational amplifier",
+    "estimatedPriceEur": 3.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=OPA2134%20Op-Amp",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=OPA2134%20Op-Amp",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=OPA2134%20Op-Amp"
+  },
+  {
+    "projectId": "x8bgsu",
+    "componentName": "Audio Input Jack",
+    "quantity": 1,
+    "specifications": "3.5mm stereo input",
+    "estimatedPriceEur": 1.2,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Audio%20Input%20Jack",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Audio%20Input%20Jack",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Audio%20Input%20Jack"
+  },
+  {
+    "projectId": "x8bgsu",
+    "componentName": "Audio Output Jack",
+    "quantity": 1,
+    "specifications": "3.5mm stereo headphone output",
+    "estimatedPriceEur": 1.2,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Audio%20Output%20Jack",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Audio%20Output%20Jack",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Audio%20Output%20Jack"
+  },
+  {
+    "projectId": "x8bgsu",
+    "componentName": "Volume Potentiometer",
+    "quantity": 1,
+    "specifications": "Linear taper, 10k ohm",
+    "estimatedPriceEur": 1.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Volume%20Potentiometer",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Volume%20Potentiometer",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Volume%20Potentiometer"
+  },
+  {
+    "projectId": "x8bgsu",
+    "componentName": "Rechargeable Battery",
+    "quantity": 1,
+    "specifications": "Lithium-ion, 3.7V",
+    "estimatedPriceEur": 5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Rechargeable%20Battery",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Rechargeable%20Battery",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Rechargeable%20Battery"
+  },
+  {
+    "projectId": "x8bgsu",
+    "componentName": "Custom PCB",
+    "quantity": 1,
+    "specifications": "Single-sided, compact design",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Custom%20PCB",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Custom%20PCB",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Custom%20PCB"
+  },
+  {
+    "projectId": "x8bgsu",
+    "componentName": "Enclosure",
+    "quantity": 1,
+    "specifications": "Compact, portable electronics case",
+    "estimatedPriceEur": 8,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Enclosure",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Enclosure",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Enclosure"
+  },
+  {
+    "projectId": "dds4ve",
+    "componentName": "Turntable",
+    "quantity": 1,
+    "specifications": "Modifiable model for record cutting",
+    "estimatedPriceEur": 150,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Turntable",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Turntable",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Turntable"
+  },
+  {
+    "projectId": "dds4ve",
+    "componentName": "Professional Cutting Head",
+    "quantity": 1,
+    "specifications": "Precision audio cutting head",
+    "estimatedPriceEur": 500,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Professional%20Cutting%20Head",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Professional%20Cutting%20Head",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Professional%20Cutting%20Head"
+  },
+  {
+    "projectId": "dds4ve",
+    "componentName": "Audio Amplifier",
+    "quantity": 1,
+    "specifications": "High-fidelity signal amplification",
+    "estimatedPriceEur": 200,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Audio%20Amplifier",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Audio%20Amplifier",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Audio%20Amplifier"
+  },
+  {
+    "projectId": "dds4ve",
+    "componentName": "Motor Controller",
+    "quantity": 1,
+    "specifications": "Precision speed control for lathe",
+    "estimatedPriceEur": 100,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Motor%20Controller",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Motor%20Controller",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Motor%20Controller"
+  },
+  {
+    "projectId": "dds4ve",
+    "componentName": "Vinyl Blank Discs",
+    "quantity": 10,
+    "specifications": "Blank vinyl recording media",
+    "estimatedPriceEur": 50,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Vinyl%20Blank%20Discs",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Vinyl%20Blank%20Discs",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Vinyl%20Blank%20Discs"
+  },
+  {
+    "projectId": "dds4ve",
+    "componentName": "Cutting Stylus",
+    "quantity": 1,
+    "specifications": "Precision cutting needle",
+    "estimatedPriceEur": 75,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Cutting%20Stylus",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Cutting%20Stylus",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Cutting%20Stylus"
+  },
+  {
+    "projectId": "we4pvm",
+    "componentName": "Microcontroller",
+    "quantity": 1,
+    "specifications": "Arduino or Raspberry Pi compatible",
+    "estimatedPriceEur": 25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Microcontroller",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Microcontroller",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Microcontroller"
+  },
+  {
+    "projectId": "we4pvm",
+    "componentName": "Servo Motors",
+    "quantity": 2,
+    "specifications": "Standard hobby servo",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Servo%20Motors",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Servo%20Motors",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Servo%20Motors"
+  },
+  {
+    "projectId": "we4pvm",
+    "componentName": "Motor Driver Board",
+    "quantity": 1,
+    "specifications": "Compatible with chosen microcontroller",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Motor%20Driver%20Board",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Motor%20Driver%20Board",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Motor%20Driver%20Board"
+  },
+  {
+    "projectId": "we4pvm",
+    "componentName": "Rechargeable Battery Pack",
+    "quantity": 1,
+    "specifications": "LiPo or NiMH, 7.4V-11.1V",
+    "estimatedPriceEur": 20,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Rechargeable%20Battery%20Pack",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Rechargeable%20Battery%20Pack",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Rechargeable%20Battery%20Pack"
+  },
+  {
+    "projectId": "we4pvm",
+    "componentName": "Wheels",
+    "quantity": 2,
+    "specifications": "Robot chassis compatible",
+    "estimatedPriceEur": 8,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Wheels",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Wheels",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Wheels"
+  },
+  {
+    "projectId": "we4pvm",
+    "componentName": "3D Printed Chassis Parts",
+    "quantity": 1,
+    "specifications": "Custom design set",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=3D%20Printed%20Chassis%20Parts",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=3D%20Printed%20Chassis%20Parts",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=3D%20Printed%20Chassis%20Parts"
+  },
+  {
+    "projectId": "rbrplc",
+    "componentName": "MDF Wood Panels",
+    "quantity": 1,
+    "specifications": "CNC-cut for subwoofer cabinet",
+    "estimatedPriceEur": 30,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=MDF%20Wood%20Panels",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=MDF%20Wood%20Panels",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=MDF%20Wood%20Panels"
+  },
+  {
+    "projectId": "rbrplc",
+    "componentName": "High-Excursion Subwoofer Driver",
+    "quantity": 1,
+    "specifications": "Professional grade, low-frequency reproduction",
+    "estimatedPriceEur": 150,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=High-Excursion%20Subwoofer%20Driver",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=High-Excursion%20Subwoofer%20Driver",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=High-Excursion%20Subwoofer%20Driver"
+  },
+  {
+    "projectId": "rbrplc",
+    "componentName": "Class D Amplifier Module",
+    "quantity": 1,
+    "specifications": "Subwoofer-specific amplification",
+    "estimatedPriceEur": 80,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Class%20D%20Amplifier%20Module",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Class%20D%20Amplifier%20Module",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Class%20D%20Amplifier%20Module"
+  },
+  {
+    "projectId": "rbrplc",
+    "componentName": "Crossover Network",
+    "quantity": 1,
+    "specifications": "Audio frequency management circuit",
+    "estimatedPriceEur": 40,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Crossover%20Network",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Crossover%20Network",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Crossover%20Network"
+  },
+  {
+    "projectId": "rbrplc",
+    "componentName": "Audio Connectors",
+    "quantity": 2,
+    "specifications": "High-quality input/output terminals",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Audio%20Connectors",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Audio%20Connectors",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Audio%20Connectors"
+  },
+  {
+    "projectId": "rbrplc",
+    "componentName": "Damping Material",
+    "quantity": 1,
+    "specifications": "Sound absorption for cabinet interior",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Damping%20Material",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Damping%20Material",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Damping%20Material"
+  },
+  {
+    "projectId": "83gbta",
+    "componentName": "Simtrace2 Hardware Board",
+    "quantity": 1,
+    "specifications": "USB-connected SIM card communication tracing board",
+    "estimatedPriceEur": 65,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Simtrace2%20Hardware%20Board",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Simtrace2%20Hardware%20Board",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Simtrace2%20Hardware%20Board"
+  },
+  {
+    "projectId": "83gbta",
+    "componentName": "SIM Card Adapter",
+    "quantity": 1,
+    "specifications": "Compatible with Simtrace2 hardware",
+    "estimatedPriceEur": 20,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=SIM%20Card%20Adapter",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=SIM%20Card%20Adapter",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=SIM%20Card%20Adapter"
+  },
+  {
+    "projectId": "83gbta",
+    "componentName": "USB Interface Module",
+    "quantity": 1,
+    "specifications": "USB communication interface for Simtrace2",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=USB%20Interface%20Module",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=USB%20Interface%20Module",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=USB%20Interface%20Module"
+  },
+  {
+    "projectId": "83gbta",
+    "componentName": "Micro USB Cable",
+    "quantity": 1,
+    "specifications": "Standard Micro USB for device connectivity",
+    "estimatedPriceEur": 5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Micro%20USB%20Cable",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Micro%20USB%20Cable",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Micro%20USB%20Cable"
+  },
+  {
+    "projectId": "83gbta",
+    "componentName": "Compact Enclosure",
+    "quantity": 1,
+    "specifications": "Protective case for Simtrace2 hardware",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Compact%20Enclosure",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Compact%20Enclosure",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Compact%20Enclosure"
+  },
+  {
+    "projectId": "hgzhjm",
+    "componentName": "Wii Motherboard",
+    "quantity": 1,
+    "specifications": "Original Nintendo Wii motherboard",
+    "estimatedPriceEur": 50,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Wii%20Motherboard",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Wii%20Motherboard",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Wii%20Motherboard"
+  },
+  {
+    "projectId": "hgzhjm",
+    "componentName": "Custom PCB",
+    "quantity": 1,
+    "specifications": "Portable Wii interface board",
+    "estimatedPriceEur": 30,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Custom%20PCB",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Custom%20PCB",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Custom%20PCB"
+  },
+  {
+    "projectId": "hgzhjm",
+    "componentName": "LCD Screen",
+    "quantity": 1,
+    "specifications": "Compact display compatible with Wii output",
+    "estimatedPriceEur": 40,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=LCD%20Screen",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=LCD%20Screen",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=LCD%20Screen"
+  },
+  {
+    "projectId": "hgzhjm",
+    "componentName": "Lithium-Ion Battery Pack",
+    "quantity": 1,
+    "specifications": "Rechargeable portable battery",
+    "estimatedPriceEur": 25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Lithium-Ion%20Battery%20Pack",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Lithium-Ion%20Battery%20Pack",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Lithium-Ion%20Battery%20Pack"
+  },
+  {
+    "projectId": "hgzhjm",
+    "componentName": "3D Printed Enclosure",
+    "quantity": 1,
+    "specifications": "Custom handheld design",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=3D%20Printed%20Enclosure",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=3D%20Printed%20Enclosure",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=3D%20Printed%20Enclosure"
+  },
+  {
+    "projectId": "hgzhjm",
+    "componentName": "Gaming Controls",
+    "quantity": 1,
+    "specifications": "Integrated buttons/joysticks",
+    "estimatedPriceEur": 20,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Gaming%20Controls",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Gaming%20Controls",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Gaming%20Controls"
+  },
+  {
+    "projectId": "5fgyhu",
+    "componentName": "Flipdot Modules",
+    "quantity": 1,
+    "specifications": "Electromagnetic display panel modules from flipdots.com",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Flipdot%20Modules",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Flipdot%20Modules",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Flipdot%20Modules"
+  },
+  {
+    "projectId": "5fgyhu",
+    "componentName": "Arduino",
+    "quantity": 1,
+    "specifications": "Microcontroller for display control",
+    "estimatedPriceEur": 25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Arduino",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Arduino",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Arduino"
+  },
+  {
+    "projectId": "5fgyhu",
+    "componentName": "Custom Driver Board",
+    "quantity": 1,
+    "specifications": "Custom PCB for flipdot module control",
+    "estimatedPriceEur": 50,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Custom%20Driver%20Board",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Custom%20Driver%20Board",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Custom%20Driver%20Board"
+  },
+  {
+    "projectId": "5fgyhu",
+    "componentName": "12V Power Supply",
+    "quantity": 1,
+    "specifications": "DC power supply for flipdot modules and electronics",
+    "estimatedPriceEur": 30,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=12V%20Power%20Supply",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=12V%20Power%20Supply",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=12V%20Power%20Supply"
+  },
+  {
+    "projectId": "5fgyhu",
+    "componentName": "Control Interface Cable",
+    "quantity": 1,
+    "specifications": "Data and power interconnect cable",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Control%20Interface%20Cable",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Control%20Interface%20Cable",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Control%20Interface%20Cable"
+  },
+  {
+    "projectId": "5fgyhu",
+    "componentName": "Mounting Frame",
+    "quantity": 1,
+    "specifications": "Structural frame for display panel",
+    "estimatedPriceEur": 40,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Mounting%20Frame",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Mounting%20Frame",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Mounting%20Frame"
+  },
+  {
+    "projectId": "i0drgb",
+    "componentName": "EEG Electrodes",
+    "quantity": 4,
+    "specifications": "Dry or wet contact, medical-grade",
+    "estimatedPriceEur": 75,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=EEG%20Electrodes",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=EEG%20Electrodes",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=EEG%20Electrodes"
+  },
+  {
+    "projectId": "i0drgb",
+    "componentName": "Signal Processing Board",
+    "quantity": 1,
+    "specifications": "High-resolution analog-to-digital conversion",
+    "estimatedPriceEur": 150,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Signal%20Processing%20Board",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Signal%20Processing%20Board",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Signal%20Processing%20Board"
+  },
+  {
+    "projectId": "i0drgb",
+    "componentName": "Wireless Transmission Module",
+    "quantity": 1,
+    "specifications": "Bluetooth Low Energy or WiFi",
+    "estimatedPriceEur": 25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Wireless%20Transmission%20Module",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Wireless%20Transmission%20Module",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Wireless%20Transmission%20Module"
+  },
+  {
+    "projectId": "i0drgb",
+    "componentName": "Microcontroller",
+    "quantity": 1,
+    "specifications": "Low-power, sleep-mode capable",
+    "estimatedPriceEur": 35,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Microcontroller",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Microcontroller",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Microcontroller"
+  },
+  {
+    "projectId": "i0drgb",
+    "componentName": "High-Capacity Storage Device",
+    "quantity": 1,
+    "specifications": "Minimum 16GB, solid-state",
+    "estimatedPriceEur": 50,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=High-Capacity%20Storage%20Device",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=High-Capacity%20Storage%20Device",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=High-Capacity%20Storage%20Device"
+  },
+  {
+    "projectId": "i0drgb",
+    "componentName": "Lithium Polymer Battery",
+    "quantity": 1,
+    "specifications": "Rechargeable, minimum 1000mAh",
+    "estimatedPriceEur": 30,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Lithium%20Polymer%20Battery",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Lithium%20Polymer%20Battery",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Lithium%20Polymer%20Battery"
+  },
+  {
+    "projectId": "i0drgb",
+    "componentName": "Headband/Mounting System",
+    "quantity": 1,
+    "specifications": "Adjustable, comfortable, lightweight",
+    "estimatedPriceEur": 45,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Headband%2FMounting%20System",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Headband%2FMounting%20System",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Headband%2FMounting%20System"
+  },
+  {
+    "projectId": "sd9b32",
+    "componentName": "Raspberry Pi",
+    "quantity": 1,
+    "specifications": "Single board computer, latest model recommended",
+    "estimatedPriceEur": 45,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Raspberry%20Pi",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Raspberry%20Pi",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Raspberry%20Pi"
+  },
+  {
+    "projectId": "sd9b32",
+    "componentName": "USB Webcam",
+    "quantity": 3,
+    "specifications": "High resolution, wide-angle",
+    "estimatedPriceEur": 30,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=USB%20Webcam",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=USB%20Webcam",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=USB%20Webcam"
+  },
+  {
+    "projectId": "sd9b32",
+    "componentName": "LED Lighting",
+    "quantity": 1,
+    "specifications": "Compact LED strip or panel",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=LED%20Lighting",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=LED%20Lighting",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=LED%20Lighting"
+  },
+  {
+    "projectId": "sd9b32",
+    "componentName": "Touchscreen Display",
+    "quantity": 1,
+    "specifications": "Compact, compatible with Raspberry Pi",
+    "estimatedPriceEur": 50,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Touchscreen%20Display",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Touchscreen%20Display",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Touchscreen%20Display"
+  },
+  {
+    "projectId": "sd9b32",
+    "componentName": "Enclosure/Frame",
+    "quantity": 1,
+    "specifications": "Custom mounting for cameras and components",
+    "estimatedPriceEur": 75,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Enclosure%2FFrame",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Enclosure%2FFrame",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Enclosure%2FFrame"
+  },
+  {
+    "projectId": "7mfnx7",
+    "componentName": "Raspberry Pi 4",
+    "quantity": 1,
+    "specifications": "Single board computer, suitable for machine learning",
+    "estimatedPriceEur": 65,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Raspberry%20Pi%204",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Raspberry%20Pi%204",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Raspberry%20Pi%204"
+  },
+  {
+    "projectId": "7mfnx7",
+    "componentName": "Jetson Nano",
+    "quantity": 1,
+    "specifications": "Alternative single board computer for AI applications",
+    "estimatedPriceEur": 99,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Jetson%20Nano",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Jetson%20Nano",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Jetson%20Nano"
+  },
+  {
+    "projectId": "7mfnx7",
+    "componentName": "High-resolution camera module",
+    "quantity": 1,
+    "specifications": "Compatible with Raspberry Pi or Jetson Nano",
+    "estimatedPriceEur": 45,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=High-resolution%20camera%20module",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=High-resolution%20camera%20module",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=High-resolution%20camera%20module"
+  },
+  {
+    "projectId": "7mfnx7",
+    "componentName": "Weatherproof enclosure",
+    "quantity": 1,
+    "specifications": "Outdoor-rated protective case",
+    "estimatedPriceEur": 35,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Weatherproof%20enclosure",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Weatherproof%20enclosure",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Weatherproof%20enclosure"
+  },
+  {
+    "projectId": "7mfnx7",
+    "componentName": "External power bank",
+    "quantity": 1,
+    "specifications": "High capacity for outdoor use",
+    "estimatedPriceEur": 50,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=External%20power%20bank",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=External%20power%20bank",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=External%20power%20bank"
+  },
+  {
+    "projectId": "7mfnx7",
+    "componentName": "SD card",
+    "quantity": 1,
+    "specifications": "High capacity storage, Class 10",
+    "estimatedPriceEur": 20,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=SD%20card",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=SD%20card",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=SD%20card"
+  },
+  {
+    "projectId": "7mfnx7",
+    "componentName": "Wide-angle lens",
+    "quantity": 1,
+    "specifications": "For camera module, outdoor field of view",
+    "estimatedPriceEur": 25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Wide-angle%20lens",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Wide-angle%20lens",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Wide-angle%20lens"
+  },
+  {
+    "projectId": "yn01hf",
+    "componentName": "ESP32",
+    "quantity": 1,
+    "specifications": "WiFi-enabled microcontroller with integrated wireless capabilities",
+    "estimatedPriceEur": 8.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=ESP32",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=ESP32",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=ESP32"
+  },
+  {
+    "projectId": "yn01hf",
+    "componentName": "OLED Display",
+    "quantity": 1,
+    "specifications": "Small monochrome or color display, I2C interface",
+    "estimatedPriceEur": 12,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=OLED%20Display",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=OLED%20Display",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=OLED%20Display"
+  },
+  {
+    "projectId": "yn01hf",
+    "componentName": "Li-Po Battery",
+    "quantity": 1,
+    "specifications": "Rechargeable lithium polymer battery, 3.7V, 1000-2000mAh",
+    "estimatedPriceEur": 7.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Li-Po%20Battery",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Li-Po%20Battery",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Li-Po%20Battery"
+  },
+  {
+    "projectId": "yn01hf",
+    "componentName": "WiFi Antenna",
+    "quantity": 1,
+    "specifications": "External or PCB antenna for ESP32",
+    "estimatedPriceEur": 3,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=WiFi%20Antenna",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=WiFi%20Antenna",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=WiFi%20Antenna"
+  },
+  {
+    "projectId": "yn01hf",
+    "componentName": "Enclosure/Case",
+    "quantity": 1,
+    "specifications": "Compact handheld project box",
+    "estimatedPriceEur": 5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Enclosure%2FCase",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Enclosure%2FCase",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Enclosure%2FCase"
+  },
+  {
+    "projectId": "v227o5",
+    "componentName": "Software Defined Radio (SDR) Receiver",
+    "quantity": 1,
+    "specifications": "Compatible with satellite frequency bands",
+    "estimatedPriceEur": 50,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Software%20Defined%20Radio%20(SDR)%20Receiver",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Software%20Defined%20Radio%20(SDR)%20Receiver",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Software%20Defined%20Radio%20(SDR)%20Receiver"
+  },
+  {
+    "projectId": "v227o5",
+    "componentName": "High-Gain Directional Antenna",
+    "quantity": 1,
+    "specifications": "Wideband, satellite tracking capable",
+    "estimatedPriceEur": 75,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=High-Gain%20Directional%20Antenna",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=High-Gain%20Directional%20Antenna",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=High-Gain%20Directional%20Antenna"
+  },
+  {
+    "projectId": "v227o5",
+    "componentName": "GPS Module",
+    "quantity": 1,
+    "specifications": "High-precision, NMEA compatible",
+    "estimatedPriceEur": 30,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=GPS%20Module",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=GPS%20Module",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=GPS%20Module"
+  },
+  {
+    "projectId": "v227o5",
+    "componentName": "Microcontroller",
+    "quantity": 1,
+    "specifications": "Raspberry Pi or Arduino, with sufficient processing power",
+    "estimatedPriceEur": 45,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Microcontroller",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Microcontroller",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Microcontroller"
+  },
+  {
+    "projectId": "v227o5",
+    "componentName": "LCD/OLED Display",
+    "quantity": 1,
+    "specifications": "Readable outdoors, minimum 2.4 inches",
+    "estimatedPriceEur": 25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=LCD%2FOLED%20Display",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=LCD%2FOLED%20Display",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=LCD%2FOLED%20Display"
+  },
+  {
+    "projectId": "v227o5",
+    "componentName": "Rechargeable Battery",
+    "quantity": 1,
+    "specifications": "Lithium-ion, minimum 2000mAh",
+    "estimatedPriceEur": 20,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Rechargeable%20Battery",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Rechargeable%20Battery",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Rechargeable%20Battery"
+  },
+  {
+    "projectId": "483tlo",
+    "componentName": "Casio Calculator/Watch",
+    "quantity": 1,
+    "specifications": "Base device for modification",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Casio%20Calculator%2FWatch",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Casio%20Calculator%2FWatch",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Casio%20Calculator%2FWatch"
+  },
+  {
+    "projectId": "483tlo",
+    "componentName": "Custom PCB",
+    "quantity": 1,
+    "specifications": "Custom printed circuit board for hardware modifications",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Custom%20PCB",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Custom%20PCB",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Custom%20PCB"
+  },
+  {
+    "projectId": "483tlo",
+    "componentName": "Microcontroller",
+    "quantity": 1,
+    "specifications": "For custom firmware and additional processing",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Microcontroller",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Microcontroller",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Microcontroller"
+  },
+  {
+    "projectId": "483tlo",
+    "componentName": "OLED Display",
+    "quantity": 1,
+    "specifications": "Replacement or supplemental display module",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=OLED%20Display",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=OLED%20Display",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=OLED%20Display"
+  },
+  {
+    "projectId": "483tlo",
+    "componentName": "Programming Adapter",
+    "quantity": 1,
+    "specifications": "Device for flashing custom firmware",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Programming%20Adapter",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Programming%20Adapter",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Programming%20Adapter"
+  },
+  {
+    "projectId": "483tlo",
+    "componentName": "Replacement Battery",
+    "quantity": 1,
+    "specifications": "Power source for modified device",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Replacement%20Battery",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Replacement%20Battery",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Replacement%20Battery"
+  },
+  {
+    "projectId": "ehfh1q",
+    "componentName": "Raspberry Pi 4",
+    "quantity": 1,
+    "specifications": "4GB RAM model preferred",
+    "estimatedPriceEur": 55,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Raspberry%20Pi%204",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Raspberry%20Pi%204",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Raspberry%20Pi%204"
+  },
+  {
+    "projectId": "ehfh1q",
+    "componentName": "Soil Moisture Sensor",
+    "quantity": 2,
+    "specifications": "Capacitive type, analog output",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Soil%20Moisture%20Sensor",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Soil%20Moisture%20Sensor",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Soil%20Moisture%20Sensor"
+  },
+  {
+    "projectId": "ehfh1q",
+    "componentName": "Raspberry Pi Camera Module",
+    "quantity": 1,
+    "specifications": "High resolution, compatible with Raspberry Pi",
+    "estimatedPriceEur": 25,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Raspberry%20Pi%20Camera%20Module",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Raspberry%20Pi%20Camera%20Module",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Raspberry%20Pi%20Camera%20Module"
+  },
+  {
+    "projectId": "ehfh1q",
+    "componentName": "Water Pump",
+    "quantity": 1,
+    "specifications": "12V DC, submersible",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Water%20Pump",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Water%20Pump",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Water%20Pump"
+  },
+  {
+    "projectId": "ehfh1q",
+    "componentName": "Relay Board",
+    "quantity": 1,
+    "specifications": "4-channel, 5V compatible",
+    "estimatedPriceEur": 8,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Relay%20Board",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Relay%20Board",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Relay%20Board"
+  },
+  {
+    "projectId": "ehfh1q",
+    "componentName": "Weather Sensor",
+    "quantity": 1,
+    "specifications": "Multi-parameter environmental monitoring",
+    "estimatedPriceEur": 20,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Weather%20Sensor",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Weather%20Sensor",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Weather%20Sensor"
+  },
+  {
+    "projectId": "ehfh1q",
+    "componentName": "Temperature/Humidity Sensor",
+    "quantity": 1,
+    "specifications": "Digital output, high accuracy",
+    "estimatedPriceEur": 12,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Temperature%2FHumidity%20Sensor",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Temperature%2FHumidity%20Sensor",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Temperature%2FHumidity%20Sensor"
+  },
+  {
+    "projectId": "ehfh1q",
+    "componentName": "Power Supply",
+    "quantity": 1,
+    "specifications": "5V/3A, USB-C for Raspberry Pi",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Power%20Supply",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Power%20Supply",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Power%20Supply"
+  },
+  {
+    "projectId": "qrv7el",
+    "componentName": "Raspberry Pi Pico",
+    "quantity": 1,
+    "specifications": "Microcontroller board",
+    "estimatedPriceEur": 5.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Raspberry%20Pi%20Pico",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Raspberry%20Pi%20Pico",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Raspberry%20Pi%20Pico"
+  },
+  {
+    "projectId": "qrv7el",
+    "componentName": "Custom PCB",
+    "quantity": 1,
+    "specifications": "Voltage glitching circuit board",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Custom%20PCB",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Custom%20PCB",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Custom%20PCB"
+  },
+  {
+    "projectId": "qrv7el",
+    "componentName": "Precision Voltage Regulator",
+    "quantity": 1,
+    "specifications": "High-precision voltage control",
+    "estimatedPriceEur": 8,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Precision%20Voltage%20Regulator",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Precision%20Voltage%20Regulator",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Precision%20Voltage%20Regulator"
+  },
+  {
+    "projectId": "qrv7el",
+    "componentName": "Target Device Connector",
+    "quantity": 1,
+    "specifications": "Multi-pin interface for target systems",
+    "estimatedPriceEur": 12,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Target%20Device%20Connector",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Target%20Device%20Connector",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Target%20Device%20Connector"
+  },
+  {
+    "projectId": "qrv7el",
+    "componentName": "High-Speed Switching Transistor",
+    "quantity": 2,
+    "specifications": "Fast switching for voltage manipulation",
+    "estimatedPriceEur": 3.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=High-Speed%20Switching%20Transistor",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=High-Speed%20Switching%20Transistor",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=High-Speed%20Switching%20Transistor"
+  },
+  {
+    "projectId": "l02rab",
+    "componentName": "ESP32 Module",
+    "quantity": 5,
+    "specifications": "Wireless microcontroller module",
+    "estimatedPriceEur": 5.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=ESP32%20Module",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=ESP32%20Module",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=ESP32%20Module"
+  },
+  {
+    "projectId": "l02rab",
+    "componentName": "BNO085 IMU Sensor",
+    "quantity": 5,
+    "specifications": "Inertial measurement unit sensor",
+    "estimatedPriceEur": 8,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=BNO085%20IMU%20Sensor",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=BNO085%20IMU%20Sensor",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=BNO085%20IMU%20Sensor"
+  },
+  {
+    "projectId": "l02rab",
+    "componentName": "Li-Po Battery",
+    "quantity": 5,
+    "specifications": "Rechargeable lithium polymer battery",
+    "estimatedPriceEur": 4.5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Li-Po%20Battery",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Li-Po%20Battery",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Li-Po%20Battery"
+  },
+  {
+    "projectId": "l02rab",
+    "componentName": "Flexible Straps",
+    "quantity": 5,
+    "specifications": "Adjustable body tracking mounting straps",
+    "estimatedPriceEur": 3,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Flexible%20Straps",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Flexible%20Straps",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Flexible%20Straps"
+  },
+  {
+    "projectId": "l02rab",
+    "componentName": "3D Printed Case",
+    "quantity": 5,
+    "specifications": "Custom housing for IMU sensor module",
+    "estimatedPriceEur": 2,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=3D%20Printed%20Case",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=3D%20Printed%20Case",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=3D%20Printed%20Case"
+  },
+  {
+    "projectId": "l02rab",
+    "componentName": "Wireless Adapter",
+    "quantity": 1,
+    "specifications": "Signal receiver/transmitter for body tracking",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Wireless%20Adapter",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Wireless%20Adapter",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Wireless%20Adapter"
+  },
+  {
+    "projectId": "au86xi",
+    "componentName": "Arduino Nano / Teensy Microcontroller",
+    "quantity": 1,
+    "specifications": "MIDI-capable microcontroller",
+    "estimatedPriceEur": 20,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Arduino%20Nano%20%2F%20Teensy%20Microcontroller",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Arduino%20Nano%20%2F%20Teensy%20Microcontroller",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Arduino%20Nano%20%2F%20Teensy%20Microcontroller"
+  },
+  {
+    "projectId": "au86xi",
+    "componentName": "Rotary Encoder",
+    "quantity": 4,
+    "specifications": "Detented, with push-button switch",
+    "estimatedPriceEur": 5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Rotary%20Encoder",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Rotary%20Encoder",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Rotary%20Encoder"
+  },
+  {
+    "projectId": "au86xi",
+    "componentName": "Momentary Button",
+    "quantity": 8,
+    "specifications": "Tactile, panel-mount",
+    "estimatedPriceEur": 2,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Momentary%20Button",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Momentary%20Button",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Momentary%20Button"
+  },
+  {
+    "projectId": "au86xi",
+    "componentName": "Linear Fader",
+    "quantity": 4,
+    "specifications": "60mm travel, MIDI-compatible",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Linear%20Fader",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Linear%20Fader",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Linear%20Fader"
+  },
+  {
+    "projectId": "au86xi",
+    "componentName": "MIDI Interface Module",
+    "quantity": 1,
+    "specifications": "USB-MIDI compatible",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=MIDI%20Interface%20Module",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=MIDI%20Interface%20Module",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=MIDI%20Interface%20Module"
+  },
+  {
+    "projectId": "au86xi",
+    "componentName": "Custom Enclosure",
+    "quantity": 1,
+    "specifications": "Compact, portable design",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Custom%20Enclosure",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Custom%20Enclosure",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Custom%20Enclosure"
+  },
+  {
+    "projectId": "au86xi",
+    "componentName": "USB Interface Cable",
+    "quantity": 1,
+    "specifications": "USB-A to Mini-B",
+    "estimatedPriceEur": 5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=USB%20Interface%20Cable",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=USB%20Interface%20Cable",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=USB%20Interface%20Cable"
+  },
+  {
+    "projectId": "jfny5",
+    "componentName": "RAMN Board",
+    "quantity": 1,
+    "specifications": "Automotive security research platform",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=RAMN%20Board",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=RAMN%20Board",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=RAMN%20Board"
+  },
+  {
+    "projectId": "jfny5",
+    "componentName": "CAN FD Interface",
+    "quantity": 1,
+    "specifications": "USB CAN FD communication module",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=CAN%20FD%20Interface",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=CAN%20FD%20Interface",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=CAN%20FD%20Interface"
+  },
+  {
+    "projectId": "jfny5",
+    "componentName": "OBD-II Connector",
+    "quantity": 1,
+    "specifications": "Automotive diagnostic port adapter",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=OBD-II%20Connector",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=OBD-II%20Connector",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=OBD-II%20Connector"
+  },
+  {
+    "projectId": "jfny5",
+    "componentName": "Test ECU",
+    "quantity": 1,
+    "specifications": "Electronic Control Unit for security testing",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Test%20ECU",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Test%20ECU",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Test%20ECU"
+  },
+  {
+    "projectId": "jfny5",
+    "componentName": "USB Interface",
+    "quantity": 1,
+    "specifications": "USB connectivity module",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=USB%20Interface",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=USB%20Interface",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=USB%20Interface"
+  },
+  {
+    "projectId": "jfny5",
+    "componentName": "Diagnostic Adapter",
+    "quantity": 1,
+    "specifications": "Vehicle communication diagnostic tool",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Diagnostic%20Adapter",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Diagnostic%20Adapter",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Diagnostic%20Adapter"
+  },
+  {
+    "projectId": "tsk5t3",
+    "componentName": "Furby Toy",
+    "quantity": 1,
+    "specifications": "Original model, suitable for modification",
+    "estimatedPriceEur": 30,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Furby%20Toy",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Furby%20Toy",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Furby%20Toy"
+  },
+  {
+    "projectId": "tsk5t3",
+    "componentName": "ESP32 Microcontroller",
+    "quantity": 1,
+    "specifications": "Development board with WiFi and Bluetooth",
+    "estimatedPriceEur": 15,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=ESP32%20Microcontroller",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=ESP32%20Microcontroller",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=ESP32%20Microcontroller"
+  },
+  {
+    "projectId": "tsk5t3",
+    "componentName": "Custom PCB",
+    "quantity": 1,
+    "specifications": "Prototype circuit board for Furby electronics replacement",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Custom%20PCB",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Custom%20PCB",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Custom%20PCB"
+  },
+  {
+    "projectId": "tsk5t3",
+    "componentName": "LiPo Battery",
+    "quantity": 1,
+    "specifications": "Rechargeable lithium polymer battery, 3.7V",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=LiPo%20Battery",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=LiPo%20Battery",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=LiPo%20Battery"
+  },
+  {
+    "projectId": "tsk5t3",
+    "componentName": "Motor Driver",
+    "quantity": 1,
+    "specifications": "H-bridge driver for Furby's mechanical components",
+    "estimatedPriceEur": 5,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Motor%20Driver",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Motor%20Driver",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Motor%20Driver"
+  },
+  {
+    "projectId": "oi230a",
+    "componentName": "Language Processing Engine",
+    "quantity": 1,
+    "specifications": "AI-powered NLP module",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Language%20Processing%20Engine",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Language%20Processing%20Engine",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Language%20Processing%20Engine"
+  },
+  {
+    "projectId": "oi230a",
+    "componentName": "Machine Learning Model",
+    "quantity": 1,
+    "specifications": "Context-aware AI model",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Machine%20Learning%20Model",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Machine%20Learning%20Model",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Machine%20Learning%20Model"
+  },
+  {
+    "projectId": "oi230a",
+    "componentName": "User Profile Database",
+    "quantity": 1,
+    "specifications": "Cloud-based user data storage",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=User%20Profile%20Database",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=User%20Profile%20Database",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=User%20Profile%20Database"
+  },
+  {
+    "projectId": "oi230a",
+    "componentName": "Cloud Backend Service",
+    "quantity": 1,
+    "specifications": "Scalable server infrastructure",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Cloud%20Backend%20Service",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Cloud%20Backend%20Service",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Cloud%20Backend%20Service"
+  },
+  {
+    "projectId": "oi230a",
+    "componentName": "Cross-Platform SDK",
+    "quantity": 1,
+    "specifications": "Multi-platform development framework",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Cross-Platform%20SDK",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Cross-Platform%20SDK",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Cross-Platform%20SDK"
+  },
+  {
+    "projectId": "uqn1pg",
+    "componentName": "High-Performance GPU",
+    "quantity": 1,
+    "specifications": "GPU capable of real-time video processing",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=High-Performance%20GPU",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=High-Performance%20GPU",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=High-Performance%20GPU"
+  },
+  {
+    "projectId": "uqn1pg",
+    "componentName": "Video Capture Interface",
+    "quantity": 1,
+    "specifications": "High-bandwidth video input device",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Video%20Capture%20Interface",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Video%20Capture%20Interface",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Video%20Capture%20Interface"
+  },
+  {
+    "projectId": "uqn1pg",
+    "componentName": "Video Streaming Codec Library",
+    "quantity": 1,
+    "specifications": "Software library for video codec processing",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Video%20Streaming%20Codec%20Library",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Video%20Streaming%20Codec%20Library",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Video%20Streaming%20Codec%20Library"
+  },
+  {
+    "projectId": "uqn1pg",
+    "componentName": "Real-Time Image Processing Framework",
+    "quantity": 1,
+    "specifications": "Software library for image transformation",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Real-Time%20Image%20Processing%20Framework",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Real-Time%20Image%20Processing%20Framework",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Real-Time%20Image%20Processing%20Framework"
+  },
+  {
+    "projectId": "uqn1pg",
+    "componentName": "User Interface Library",
+    "quantity": 1,
+    "specifications": "Graphics/UI rendering library",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=User%20Interface%20Library",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=User%20Interface%20Library",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=User%20Interface%20Library"
+  },
+  {
+    "projectId": "l8zkfx",
+    "componentName": "Prolink Network Interface Module",
+    "quantity": 1,
+    "specifications": "Ethernet/network protocol handler for Pioneer CDJ communication",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Prolink%20Network%20Interface%20Module",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Prolink%20Network%20Interface%20Module",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Prolink%20Network%20Interface%20Module"
+  },
+  {
+    "projectId": "l8zkfx",
+    "componentName": "Graphics Rendering Engine",
+    "quantity": 1,
+    "specifications": "Real-time visual effect generation software",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Graphics%20Rendering%20Engine",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Graphics%20Rendering%20Engine",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Graphics%20Rendering%20Engine"
+  },
+  {
+    "projectId": "l8zkfx",
+    "componentName": "Audio Analysis Library",
+    "quantity": 1,
+    "specifications": "Software module for extracting musical characteristics",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Audio%20Analysis%20Library",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Audio%20Analysis%20Library",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Audio%20Analysis%20Library"
+  },
+  {
+    "projectId": "l8zkfx",
+    "componentName": "Performance Mapping Software",
+    "quantity": 1,
+    "specifications": "Middleware for synchronizing visual effects with musical parameters",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Performance%20Mapping%20Software",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Performance%20Mapping%20Software",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Performance%20Mapping%20Software"
+  },
+  {
+    "projectId": "l8zkfx",
+    "componentName": "High-Performance GPU",
+    "quantity": 1,
+    "specifications": "Graphics processing unit for real-time rendering",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=High-Performance%20GPU",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=High-Performance%20GPU",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=High-Performance%20GPU"
+  },
+  {
+    "projectId": "b9rhs3",
+    "componentName": "Smart Light Bulb with Linux Capability",
+    "quantity": 1,
+    "specifications": "Embedded Linux-capable IoT device",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Smart%20Light%20Bulb%20with%20Linux%20Capability",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Smart%20Light%20Bulb%20with%20Linux%20Capability",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Smart%20Light%20Bulb%20with%20Linux%20Capability"
+  },
+  {
+    "projectId": "b9rhs3",
+    "componentName": "MicroSD Card",
+    "quantity": 1,
+    "specifications": "For storing server software and data",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=MicroSD%20Card",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=MicroSD%20Card",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=MicroSD%20Card"
+  },
+  {
+    "projectId": "b9rhs3",
+    "componentName": "Network Adapter",
+    "quantity": 1,
+    "specifications": "Embedded network interface",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Network%20Adapter",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Network%20Adapter",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Network%20Adapter"
+  },
+  {
+    "projectId": "b9rhs3",
+    "componentName": "Linux-Compatible ARM Processor",
+    "quantity": 1,
+    "specifications": "Integrated in smart light bulb",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Linux-Compatible%20ARM%20Processor",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Linux-Compatible%20ARM%20Processor",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Linux-Compatible%20ARM%20Processor"
+  },
+  {
+    "projectId": "b9rhs3",
+    "componentName": "Minimal Minecraft Server Software",
+    "quantity": 1,
+    "specifications": "Lightweight server distribution",
+    "estimatedPriceEur": 0,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Minimal%20Minecraft%20Server%20Software",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Minimal%20Minecraft%20Server%20Software",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Minimal%20Minecraft%20Server%20Software"
+  },
+  {
+    "projectId": "jespkw",
+    "componentName": "iPhone",
+    "quantity": 1,
+    "specifications": "Target iOS device for jailbreak research",
+    "estimatedPriceEur": 800,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=iPhone",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=iPhone",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=iPhone"
+  },
+  {
+    "projectId": "jespkw",
+    "componentName": "MacBook",
+    "quantity": 1,
+    "specifications": "Development workstation with macOS",
+    "estimatedPriceEur": 1500,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=MacBook",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=MacBook",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=MacBook"
+  },
+  {
+    "projectId": "jespkw",
+    "componentName": "iOS SDK",
+    "quantity": 1,
+    "specifications": "Apple development toolkit",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=iOS%20SDK",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=iOS%20SDK",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=iOS%20SDK"
+  },
+  {
+    "projectId": "jespkw",
+    "componentName": "Virtualization Software",
+    "quantity": 1,
+    "specifications": "VM platform for testing",
+    "estimatedPriceEur": 100,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Virtualization%20Software",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Virtualization%20Software",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Virtualization%20Software"
+  },
+  {
+    "projectId": "jespkw",
+    "componentName": "Hex Editor",
+    "quantity": 1,
+    "specifications": "Binary file editing tool",
+    "estimatedPriceEur": null,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Hex%20Editor",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Hex%20Editor",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Hex%20Editor"
+  },
+  {
+    "projectId": "jespkw",
+    "componentName": "Debugger/Disassembler",
+    "quantity": 1,
+    "specifications": "Reverse engineering tool",
+    "estimatedPriceEur": 200,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Debugger%2FDisassembler",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Debugger%2FDisassembler",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Debugger%2FDisassembler"
+  },
+  {
+    "projectId": "qinngr",
+    "componentName": "Single Board Computer (SBC)",
+    "quantity": 1,
+    "specifications": "Capable of running Linux, minimum 4GB RAM",
+    "estimatedPriceEur": 80,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Single%20Board%20Computer%20(SBC)",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Single%20Board%20Computer%20(SBC)",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Single%20Board%20Computer%20(SBC)"
+  },
+  {
+    "projectId": "qinngr",
+    "componentName": "SSD Storage",
+    "quantity": 1,
+    "specifications": "2TB or larger, SATA/NVMe",
+    "estimatedPriceEur": 150,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=SSD%20Storage",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=SSD%20Storage",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=SSD%20Storage"
+  },
+  {
+    "projectId": "qinngr",
+    "componentName": "Ethernet Cable",
+    "quantity": 1,
+    "specifications": "Cat6 or better, minimum 1m length",
+    "estimatedPriceEur": 10,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Ethernet%20Cable",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Ethernet%20Cable",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Ethernet%20Cable"
+  },
+  {
+    "projectId": "qinngr",
+    "componentName": "Uninterruptible Power Supply (UPS)",
+    "quantity": 1,
+    "specifications": "Optional, recommended for node stability",
+    "estimatedPriceEur": 100,
+    "mouserUrl": "https://www.mouser.com/Search/Refine?Keyword=Uninterruptible%20Power%20Supply%20(UPS)",
+    "digikeyUrl": "https://www.digikey.com/en/products/filter?keywords=Uninterruptible%20Power%20Supply%20(UPS)",
+    "aliexpressUrl": "https://www.aliexpress.com/wholesale?SearchText=Uninterruptible%20Power%20Supply%20(UPS)"
+  }
+]

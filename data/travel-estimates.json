@@ -1,0 +1,122 @@
+[
+  {
+    "hackathonId": "h8j92w",
+    "mode": "bus",
+    "provider": "Flixbus",
+    "estimatedPriceEur": 20,
+    "estimatedDurationHours": 0,
+    "bookingUrl": "https://www.flixbus.com/bus-routes?route=Utrecht-Utrecht"
+  },
+  {
+    "hackathonId": "h8j92w",
+    "mode": "train",
+    "provider": "NS International / DB",
+    "estimatedPriceEur": 30,
+    "estimatedDurationHours": 0,
+    "bookingUrl": "https://www.nsinternational.com/en/traintickets/#/search/Utrecht/Utrecht"
+  },
+  {
+    "hackathonId": "pfstvc",
+    "mode": "bus",
+    "provider": "Flixbus",
+    "estimatedPriceEur": 20,
+    "estimatedDurationHours": 0.9,
+    "bookingUrl": "https://www.flixbus.com/bus-routes?route=Utrecht-The%20Hague"
+  },
+  {
+    "hackathonId": "pfstvc",
+    "mode": "train",
+    "provider": "NS International / DB",
+    "estimatedPriceEur": 30,
+    "estimatedDurationHours": 0.5,
+    "bookingUrl": "https://www.nsinternational.com/en/traintickets/#/search/Utrecht/The%20Hague"
+  },
+  {
+    "hackathonId": "vi9yrx",
+    "mode": "bus",
+    "provider": "Flixbus",
+    "estimatedPriceEur": 20,
+    "estimatedDurationHours": 0.6,
+    "bookingUrl": "https://www.flixbus.com/bus-routes?route=Utrecht-Amsterdam"
+  },
+  {
+    "hackathonId": "vi9yrx",
+    "mode": "train",
+    "provider": "NS International / DB",
+    "estimatedPriceEur": 30,
+    "estimatedDurationHours": 0.3,
+    "bookingUrl": "https://www.nsinternational.com/en/traintickets/#/search/Utrecht/Amsterdam"
+  },
+  {
+    "hackathonId": "jr12qy",
+    "mode": "bus",
+    "provider": "Flixbus",
+    "estimatedPriceEur": 20,
+    "estimatedDurationHours": 0.9,
+    "bookingUrl": "https://www.flixbus.com/bus-routes?route=Utrecht-The%20Hague"
+  },
+  {
+    "hackathonId": "jr12qy",
+    "mode": "train",
+    "provider": "NS International / DB",
+    "estimatedPriceEur": 30,
+    "estimatedDurationHours": 0.5,
+    "bookingUrl": "https://www.nsinternational.com/en/traintickets/#/search/Utrecht/The%20Hague"
+  },
+  {
+    "hackathonId": "nubwl1",
+    "mode": "bus",
+    "provider": "Flixbus",
+    "estimatedPriceEur": 86,
+    "estimatedDurationHours": 16,
+    "bookingUrl": "https://www.flixbus.com/bus-routes?route=Utrecht-Cannes"
+  },
+  {
+    "hackathonId": "nubwl1",
+    "mode": "train",
+    "provider": "NS International / DB",
+    "estimatedPriceEur": 173,
+    "estimatedDurationHours": 9.6,
+    "bookingUrl": "https://www.nsinternational.com/en/traintickets/#/search/Utrecht/Cannes"
+  },
+  {
+    "hackathonId": "nubwl1",
+    "mode": "budget_flight",
+    "provider": "Ryanair / EasyJet / Transavia",
+    "estimatedPriceEur": 140,
+    "estimatedDurationHours": 5.2,
+    "bookingUrl": "https://www.google.com/travel/flights?q=flights+from+Amsterdam+to+Cannes"
+  },
+  {
+    "hackathonId": "ju13cl",
+    "mode": "bus",
+    "provider": "Flixbus",
+    "estimatedPriceEur": 70,
+    "estimatedDurationHours": 13,
+    "bookingUrl": "https://www.flixbus.com/bus-routes?route=Utrecht-Dublin"
+  },
+  {
+    "hackathonId": "ju13cl",
+    "mode": "train",
+    "provider": "NS International / DB",
+    "estimatedPriceEur": 140,
+    "estimatedDurationHours": 7.8,
+    "bookingUrl": "https://www.nsinternational.com/en/traintickets/#/search/Utrecht/Dublin"
+  },
+  {
+    "hackathonId": "ju13cl",
+    "mode": "budget_flight",
+    "provider": "Ryanair / EasyJet / Transavia",
+    "estimatedPriceEur": 121,
+    "estimatedDurationHours": 5,
+    "bookingUrl": "https://www.google.com/travel/flights?q=flights+from+Amsterdam+to+Dublin"
+  },
+  {
+    "hackathonId": "h98gk5",
+    "mode": "budget_flight",
+    "provider": "Ryanair / EasyJet / Transavia",
+    "estimatedPriceEur": 205,
+    "estimatedDurationHours": 6.3,
+    "bookingUrl": "https://www.google.com/travel/flights?q=flights+from+Amsterdam+to+Lisbon"
+  }
+]
